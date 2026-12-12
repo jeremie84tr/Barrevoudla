@@ -1,22 +1,23 @@
 # Session 7 : Le tournoi d'Astera
 
 **MJ** : Nicolas Urban
-**Personnage** : Barrevoudla, Barbare (Magie sauvage) niveau 4, Drakéide rouge
+**Personnage** : Barrevoudla, Barbare (Magie sauvage) niveau 5, Drakéide rouge
 
 ## Rappel de la session précédente
 - Session 6 (vers Astera) : Barrevoudla offre l'alliance à la harpie (son nom est un cri d'oiseau) et l'invite à boire la gnôle ; elle doit répondre le soir même. Combat maritime et abordage : Barrevoudla est mis à terre par l'artefact de foudre du capitaine mort-vivant, puis réanimé. À Astera, il refuse de vendre le maudit bâton 250 po (piste : un expert dans les Brumes d'Ys) et s'inscrit au tournoi de l'arène.
 
 ## État de Barrevoudla en début de session
-Repos long à Astera, la veille du tournoi.
-- **PV** : 53 / 53, dés de vie 4 / 4d12
-- **Rage** : 3 / 3. **Souffle** : 2 / 2. **Conscience magique** : 2 / 2
+Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
+- **PV** : 67 / 67, dés de vie 5 / 5d12
+- **Rage** : 3 / 3. **Souffle** : 3 / 3 (2d10, DD 13). **Conscience magique** : 3 / 3. **Vol draconique** : 1 / 1
 - **Maudit bâton** : 2 / 2 charges
 - **Monnaie** : 160 po
 
 ## Déroulé
 
-1. **Repos long** à Astera, la veille du tournoi : Barrevoudla récupère tous ses PV, dés de vie et ressources.
-2. *(à compléter en cours de session)*
+1. **Niveau 5** : bonus de maîtrise +3, 67 PV, 5d12, Vitesse 12 m. Nouvelles aptitudes : Attaque supplémentaire, Déplacement rapide, Vol draconique. Souffle à 2d10 (DD 13, 3 utilisations).
+2. **Repos long** à Astera, la veille du tournoi : Barrevoudla récupère tous ses PV, dés de vie et ressources.
+3. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 

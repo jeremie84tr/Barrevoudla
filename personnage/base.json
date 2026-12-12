@@ -43,11 +43,11 @@
     }
   },
   "maitrises": {
-    "bonus_maitrise": 2,
+    "bonus_maitrise": 3,
     "jets_de_sauvegarde": {
       "force": {
         "maitrise": true,
-        "bonus": 5
+        "bonus": 6
       },
       "dexterite": {
         "maitrise": false,
@@ -55,7 +55,7 @@
       },
       "constitution": {
         "maitrise": true,
-        "bonus": 4
+        "bonus": 5
       },
       "intelligence": {
         "maitrise": false,
@@ -74,7 +74,7 @@
       "athletisme": {
         "carac": "force",
         "maitrise": true,
-        "bonus": 5
+        "bonus": 6
       },
       "acrobaties": {
         "carac": "dexterite",
@@ -109,7 +109,7 @@
       "nature": {
         "carac": "intelligence",
         "maitrise": true,
-        "bonus": 4
+        "bonus": 5
       },
       "religion": {
         "carac": "intelligence",
@@ -119,7 +119,7 @@
       "dressage": {
         "carac": "sagesse",
         "maitrise": true,
-        "bonus": 2
+        "bonus": 3
       },
       "intuition": {
         "carac": "sagesse",
@@ -139,12 +139,12 @@
       "survie": {
         "carac": "sagesse",
         "maitrise": true,
-        "bonus": 2
+        "bonus": 3
       },
       "intimidation": {
         "carac": "charisme",
         "maitrise": true,
-        "bonus": 1
+        "bonus": 2
       },
       "persuasion": {
         "carac": "charisme",
@@ -201,8 +201,14 @@
       },
       {
         "nom": "Souffle",
-        "description": "Remplace une attaque de l'action Attaque : cône de 4,50 m ou ligne de 9 m x 1,50 m. JS de Dextérité DD 12 : 1d10 feu, moitié si réussi. 2d10 au niveau 5.",
-        "utilisations_max": 2,
+        "description": "Remplace une attaque de l'action Attaque : cône de 4,50 m ou ligne de 9 m x 1,50 m. JS de Dextérité DD 13 : 2d10 feu, moitié si réussi. 3d10 au niveau 11.",
+        "utilisations_max": 3,
+        "recharge": "repos long"
+      },
+      {
+        "nom": "Vol draconique",
+        "description": "Action bonus (niveau 5) : des ailes spectrales apparaissent dans votre dos pendant 10 minutes, ou jusqu'à ce que vous les retractiez (sans action) ou subissiez l'état Neutralisé. Vitesse de vol égale à votre Vitesse.",
+        "utilisations_max": 1,
         "recharge": "repos long"
       },
       {
@@ -263,10 +269,22 @@
         "description": "Test de Force à la place des tests d'Acrobaties, Discrétion, Intimidation, Perception et Survie."
       },
       {
+        "nom": "Attaque supplémentaire",
+        "niveau": 5,
+        "type_action": "Action Attaque",
+        "description": "Vous pouvez attaquer deux fois au lieu d'une lorsque vous entreprenez l'action Attaque à votre tour."
+      },
+      {
+        "nom": "Déplacement rapide",
+        "niveau": 5,
+        "type_action": "Passif",
+        "description": "Votre Vitesse augmente de 3 m tant que vous ne portez pas d'armure lourde."
+      },
+      {
         "nom": "Conscience magique (Magie sauvage)",
         "niveau": 3,
         "type_action": "Action",
-        "utilisations_max": 2,
+        "utilisations_max": 3,
         "recharge": "repos long",
         "description": "Jusqu'à la fin de votre prochain tour, vous connaissez l'emplacement de tout sort ou objet magique à 18 m ou moins non caché par un abri total, et l'école de magie de chaque sort."
       },
@@ -274,7 +292,7 @@
         "nom": "Accès sauvage (Magie sauvage)",
         "niveau": 3,
         "type_action": "En entrant en Rage",
-        "description": "En entrant en rage, lancez 1d8. JS éventuel : DD 12. « Réactivable » = par une action bonus à chacun de vos tours jusqu'à la fin de la rage.",
+        "description": "En entrant en rage, lancez 1d8. JS éventuel : DD 13. « Réactivable » = par une action bonus à chacun de vos tours jusqu'à la fin de la rage.",
         "effets": {
           "1": "Créatures de votre choix à 9 m ou moins : JS CON ou 1d12 nécrotiques. Vous gagnez 1d12 + niveau de barbare PV temporaires.",
           "2": "Téléportation dans un espace inoccupé visible à 9 m ou moins. Réactivable.",

@@ -2,16 +2,16 @@
 
 > Fichier généré par `scripts/generer_fiche.py` : ne pas modifier à la main.
 
-Drakéide rouge · Barbare (Magie sauvage) niveau 4 · Fermier · Chaotique bon
+Drakéide rouge · Barbare (Magie sauvage) niveau 5 · Fermier · Chaotique bon
 Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas Urban) · Session 7, mise à jour le 2026-12-12
 
 ## Combat
 
 | PV | PV temp. | CA | Initiative | Vitesse | Maîtrise | Perception passive |
 |---|---|---|---|---|---|---|
-| 53/53 | 0 | 14 | +2 | 9 m | +2 | 10 |
+| 67/67 | 0 | 14 | +2 | 12 m | +3 | 10 |
 
-- Dés de vie : 4/4 d12
+- Dés de vie : 5/5 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
 - États : – · Inspiration : non
 - Sens : Vision dans le noir 18 m
@@ -20,9 +20,9 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 |  | Valeur | Mod. | Jet de sauvegarde |
 |---|---|---|---|
-| Force | 16 | +3 | +5 ● |
+| Force | 16 | +3 | +6 ● |
 | Dextérité | 14 | +2 | +2 |
-| Constitution | 14 | +2 | +4 ● |
+| Constitution | 14 | +2 | +5 ● |
 | Intelligence | 14 | +2 | +2 |
 | Sagesse | 10 | +0 | +0 |
 | Charisme | 8 | -1 | -1 |
@@ -31,21 +31,21 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Compétence | Carac. | Bonus |
 |---|---|---|
-| Athlétisme ● | Force | +5 |
+| Athlétisme ● | Force | +6 |
 | Acrobaties | Dextérité | +2 |
 | Discrétion | Dextérité | +2 |
 | Escamotage | Dextérité | +2 |
 | Arcanes | Intelligence | +2 |
 | Histoire | Intelligence | +2 |
 | Investigation | Intelligence | +2 |
-| Nature ● | Intelligence | +4 |
+| Nature ● | Intelligence | +5 |
 | Religion | Intelligence | +2 |
-| Dressage ● | Sagesse | +2 |
+| Dressage ● | Sagesse | +3 |
 | Intuition | Sagesse | +0 |
 | Médecine | Sagesse | +0 |
 | Perception | Sagesse | +0 |
-| Survie ● | Sagesse | +2 |
-| Intimidation ● | Charisme | +1 |
+| Survie ● | Sagesse | +3 |
+| Intimidation ● | Charisme | +2 |
 | Persuasion | Charisme | -1 |
 | Représentation | Charisme | -1 |
 | Tromperie | Charisme | -1 |
@@ -56,18 +56,19 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Attaque | Bonus | Dégâts | Notes |
 |---|---|---|---|
-| Attaque basée sur la Force | +5 | +3 | +2 dégâts supplémentaires en Rage (inclus : +3 de base sans Rage) |
-| Attaque basée sur la Dextérité | +4 | +2 |  |
-| Aubéclat (épée légendaire) | +5 | 2d6+3 contondants | Maillet d'armes, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. |
-| Souffle | – | 1d10 (2d10 au niveau 5) feu | Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 12, moitié si réussi. |
+| Attaque basée sur la Force | +6 | +3 | +2 dégâts supplémentaires en Rage (inclus : +3 de base sans Rage) |
+| Attaque basée sur la Dextérité | +5 | +2 |  |
+| Aubéclat (épée légendaire) | +6 | 2d6+3 contondants | Maillet d'armes, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. |
+| Souffle | – | 2d10 (3d10 au niveau 11) feu | Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 13, moitié si réussi. |
 
 ## Ressources
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
 | Rage | 3/3 | 1 au repos court, toutes au repos long | Toutes récupérées (repos long à Astera, session 7) |
-| Souffle | 2/2 | repos long | Toutes récupérées (repos long à Astera, session 7) |
-| Conscience magique | 2/2 | repos long |  |
+| Souffle | 3/3 | repos long | Toutes récupérées (repos long à Astera, session 7) |
+| Vol draconique | 1/1 | repos long |  |
+| Conscience magique | 3/3 | repos long |  |
 | Le maudit bâton | 2/2 | 2 à l'aube | 2 charges restantes |
 
 ## Traits et aptitudes
@@ -75,7 +76,8 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 - **Humanoïde** : Taille M (2,15 m).
 - **Ascendance draconique** : Rouge : feu.
 - **Résistance aux dégâts** : Résistance aux dégâts de feu.
-- **Souffle** : Remplace une attaque de l'action Attaque : cône de 4,50 m ou ligne de 9 m x 1,50 m. JS de Dextérité DD 12 : 1d10 feu, moitié si réussi. 2d10 au niveau 5.
+- **Souffle** : Remplace une attaque de l'action Attaque : cône de 4,50 m ou ligne de 9 m x 1,50 m. JS de Dextérité DD 13 : 2d10 feu, moitié si réussi. 3d10 au niveau 11.
+- **Vol draconique** : Action bonus (niveau 5) : des ailes spectrales apparaissent dans votre dos pendant 10 minutes, ou jusqu'à ce que vous les retractiez (sans action) ou subissiez l'état Neutralisé. Vitesse de vol égale à votre Vitesse.
 - **Vision dans le noir** : 18 m.
 - **Rage** : Si vous ne portez pas d'armure lourde. Résistance aux dégâts contondants, perforants et tranchants. +2 aux dégâts des attaques basées sur la Force (arme ou mains nues). Avantage aux tests et jets de sauvegarde de Force. Ni concentration ni sorts. Dure jusqu'à la fin de votre tour suivant ; se termine si vous enfilez une armure lourde ou subissez l'état Neutralisé. Prolongée d'un round si, à votre tour, vous effectuez un jet d'attaque contre un ennemi, contraignez un ennemi à un jet de sauvegarde ou entreprenez une action bonus pour la prolonger. 10 minutes maximum.
 - **Défense sans armure** : Sans armure, CA de base = 10 + modificateurs de Dextérité et de Constitution. Conservé avec un bouclier.
@@ -83,8 +85,10 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 - **Sens du danger** : Avantage aux jets de sauvegarde de Dextérité, sauf si Neutralisé.
 - **Témérité** : Avantage aux jets d'attaque basés sur la Force jusqu'au début de votre tour suivant, mais les jets d'attaque contre vous ont l'Avantage dans le même intervalle.
 - **Savoir primal** : Test de Force à la place des tests d'Acrobaties, Discrétion, Intimidation, Perception et Survie.
+- **Attaque supplémentaire** : Vous pouvez attaquer deux fois au lieu d'une lorsque vous entreprenez l'action Attaque à votre tour.
+- **Déplacement rapide** : Votre Vitesse augmente de 3 m tant que vous ne portez pas d'armure lourde.
 - **Conscience magique (Magie sauvage)** : Jusqu'à la fin de votre prochain tour, vous connaissez l'emplacement de tout sort ou objet magique à 18 m ou moins non caché par un abri total, et l'école de magie de chaque sort.
-- **Accès sauvage (Magie sauvage)** : En entrant en rage, lancez 1d8. JS éventuel : DD 12. « Réactivable » = par une action bonus à chacun de vos tours jusqu'à la fin de la rage.
+- **Accès sauvage (Magie sauvage)** : En entrant en rage, lancez 1d8. JS éventuel : DD 13. « Réactivable » = par une action bonus à chacun de vos tours jusqu'à la fin de la rage.
 
 ### Bottes d'arme
 

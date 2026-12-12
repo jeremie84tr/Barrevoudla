@@ -1,23 +1,23 @@
 {
   "niveau": {
-    "niveau": 4,
+    "niveau": 5,
     "xp": null,
     "xp_prochain_niveau": null,
     "note": "XP gérée par le MJ"
   },
   "combat": {
-    "pv_max": 53,
-    "pv_actuels": 53,
+    "pv_max": 67,
+    "pv_actuels": 67,
     "pv_temporaires": 0,
     "des_de_vie": {
       "type": "d12",
-      "total": 4,
-      "restants": 4,
-      "note": "Tous récupérés (repos long à Astera, début de session 7)"
+      "total": 5,
+      "restants": 5,
+      "note": "Tous disponibles (passage au niveau 5 et repos long à Astera, début de session 7)"
     },
     "classe_armure": 14,
     "initiative": 2,
-    "vitesse": "9 m",
+    "vitesse": "12 m",
     "inspiration": false,
     "jets_contre_la_mort": {
       "reussites": 0,
@@ -38,21 +38,21 @@
   "attaques": [
     {
       "nom": "Attaque basée sur la Force",
-      "bonus_attaque": 5,
+      "bonus_attaque": 6,
       "degats": "+3",
       "type_degats": "",
       "notes": "+2 dégâts supplémentaires en Rage (inclus : +3 de base sans Rage)"
     },
     {
       "nom": "Attaque basée sur la Dextérité",
-      "bonus_attaque": 4,
+      "bonus_attaque": 5,
       "degats": "+2",
       "type_degats": "",
       "notes": ""
     },
     {
       "nom": "Aubéclat (épée légendaire)",
-      "bonus_attaque": 5,
+      "bonus_attaque": 6,
       "degats": "2d6+3",
       "type_degats": "contondants",
       "notes": "Maillet d'armes, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants."
@@ -60,9 +60,9 @@
     {
       "nom": "Souffle",
       "bonus_attaque": null,
-      "degats": "1d10 (2d10 au niveau 5)",
+      "degats": "2d10 (3d10 au niveau 11)",
       "type_degats": "feu",
-      "notes": "Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 12, moitié si réussi."
+      "notes": "Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 13, moitié si réussi."
     }
   ],
   "sorts": {
@@ -121,17 +121,25 @@
     },
     {
       "nom": "Souffle",
-      "max": 2,
+      "max": 3,
       "cases_cochees": 0,
-      "restant": 2,
+      "restant": 3,
       "recharge": "repos long",
       "notes": "Toutes récupérées (repos long à Astera, session 7)"
     },
     {
-      "nom": "Conscience magique",
-      "max": 2,
+      "nom": "Vol draconique",
+      "max": 1,
       "cases_cochees": 0,
-      "restant": 2,
+      "restant": 1,
+      "recharge": "repos long",
+      "notes": ""
+    },
+    {
+      "nom": "Conscience magique",
+      "max": 3,
+      "cases_cochees": 0,
+      "restant": 3,
       "recharge": "repos long",
       "notes": ""
     },
