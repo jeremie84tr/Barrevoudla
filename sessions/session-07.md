@@ -19,7 +19,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 2. **Repos long** à Astera, la veille du tournoi : Barrevoudla récupère tous ses PV, dés de vie et ressources.
 3. **L'arène** : Barrevoudla se présente à l'arène sous le nom de **« la Sueur rouge »**. Le groupe se nomme **« les Pierres écarlates »**. Le tournoi a lieu demain.
 4. **Les Brumes d'Ys** : le groupe se rend dans ce quartier d'Astera.
-5. *(à compléter en cours de session)*
+5. **L'expert** : Barrevoudla demande à un passant où trouver l'expert à qui vendre un objet magique rare.
+6. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
