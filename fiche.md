@@ -113,7 +113,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 - **Aubéclat (épée dans son rocher, légèrement éveillée)** (Arme : Maillet d'armes · Légendaire · 10 kg) : Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau, l'un d'eux scintille d'une lueur bleue (10 petits cristaux, l'un d'eux scintille très légèrement).
 - **Anneau de saut** (Anneau · Peu commun · 390 po) : Porté, permet de lancer le sort Saut depuis l'anneau par une action bonus, à volonté, mais uniquement sur soi-même.
-- **Anneaux du maître et du soumis** (Anneau (paire) · Rare) : Ces anneaux ne peuvent être portés que par des humanoïdes. Lorsque le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis effectue exactement les mêmes gestes que le bras portant l'anneau du maître, dans la limite de ce qui est physiquement possible. Le porteur de l'anneau du maître ne peut pas faire soulever un objet lourd si le porteur de l'anneau du soumis est trop faible. Les deux anneaux sont visuellement identiques. *Barrevoudla ne sait pas lequel des deux anneaux est celui du maître : c'est son jeu avec ses victimes, il en enfile un et passe l'autre à sa victime ; soit il la contrôle, soit c'est elle qui le contrôle.*
+- **Anneaux du maître et du soumis** (Anneau (paire) · Rare) : Ces anneaux ne peuvent être portés que par des humanoïdes. Lorsque le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis effectue exactement les mêmes gestes que le bras portant l'anneau du maître, dans la limite de ce qui est physiquement possible. Le porteur de l'anneau du maître ne peut pas faire soulever un objet lourd si le porteur de l'anneau du soumis est trop faible. Les deux anneaux sont visuellement identiques. *Barrevoudla ne sait pas lequel des deux anneaux est celui du maître : c'est son jeu avec ses victimes, il en enfile un et passe l'autre à sa victime ; soit il la contrôle, soit c'est elle qui le contrôle. Première utilisation (session 7, sur Billy) : Barrevoudla a tiré l'anneau du maître.*
 - **Torche** (1 pc) : Brûle 1 heure, lumière vive sur 6 m et lumière faible sur 6 m de plus. Peut servir d'arme courante de corps à corps : 1 dégât de feu si touche.
 - **Sac de couchage** (1 po) : Permet à une créature de taille Petite ou Moyenne de dormir. Réussite automatique aux jets de sauvegarde contre le froid extrême.
 - **Gnôle** (Boisson alcoolisée) : Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie.
@@ -165,7 +165,7 @@ Session 7 en cours. Lieu : Astera, chez Billy, le vendeur d'artefacts. Session 7
 | Expert d'Astera | Expert en objets, à Astera | Rencontré (session 6) |
 | Vendeur du Coin dur | Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera) | Rencontré (session 7) : échange conclu |
 | La capitaine du navire | Capitaine du bateau du groupe | Rencontrée (session 7) |
-| Billy | Vendeur d'artefacts indiqué par la capitaine (Astera), vieille connaissance de Christophe | Rencontré (session 7) |
+| Billy | Vendeur d'artefacts indiqué par la capitaine (Astera), vieille connaissance de Christophe | Rencontré (session 7) : torturé, refuse de parler |
 
 ### Créatures
 

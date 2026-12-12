@@ -30,14 +30,16 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 10. **Le vendeur d'artefacts** : selon **Christophe**, il a le **regard fuyant**. Avec le **monocle de bourge**, Barrevoudla découvre qu'il est **con comme une brique** : moins intelligent que lui, il lui donne l'**avantage aux tests de Charisme** contre le vendeur.
 11. **Négociation** : Barrevoudla tente d'**intimider** le vendeur : **échec**. **Christophe** le connaît : c'est **Billy**. Ils évoquent le temps passé, puis Christophe négocie.
 12. **La capitaine** entre dans la boutique. **Billy** sait de quel artefact il s'agit : il l'a **vendu il y a 6 ans**, en **1701**.
-13. *(à compléter en cours de session)*
+13. **Les anneaux** : Barrevoudla passe les anneaux du maître et du soumis : **Billy reçoit celui du soumis**, Barrevoudla contrôle donc son bras. Il lui fait prendre une **torche allumée** et se l'enfoncer dans l'anus, en menaçant d'aller jusqu'au bout s'il ne parle pas. Billy refuse de parler : Barrevoudla enfonce la torche jusqu'au bout, puis la retire et récupère les anneaux.
+14. **Intimidation** : Barrevoudla lui lance un regard intimidant : **échec**.
+15. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
 | Nom | Rôle | Statut |
 |---|---|---|
 | La capitaine | Capitaine du bateau du groupe | Indique un vendeur d'artefacts pour lever le voile de brouillard |
-| Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Regard fuyant ; très peu intelligent (monocle) ; Barrevoudla échoue à l'intimider |
+| Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Regard fuyant ; très peu intelligent (monocle) ; torturé par Barrevoudla, refuse de parler |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
 
 ## État de Barrevoudla en fin de session
