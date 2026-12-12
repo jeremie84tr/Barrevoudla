@@ -28,7 +28,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 9. **Retour au bateau** : la **capitaine** indique au groupe où trouver un **vendeur d'artefacts**, pour acheter un nouvel artefact capable de **lever le voile de brouillard** qui empêche le navire de passer vers son objectif.
 10. **Le vendeur d'artefacts** : selon **Christophe**, il a le **regard fuyant**. Avec le **monocle de bourge**, Barrevoudla découvre qu'il est **con comme une brique** : moins intelligent que lui, il lui donne l'**avantage aux tests de Charisme** contre le vendeur.
 11. **Négociation** : Barrevoudla tente d'**intimider** le vendeur : **échec**. **Christophe** le connaît : c'est **Billy**. Ils évoquent le temps passé, puis Christophe négocie.
-12. *(à compléter en cours de session)*
+12. **La capitaine** entre dans la boutique. **Billy** sait de quel artefact il s'agit : il l'a **vendu il y a 6 ans**.
+13. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
