@@ -42,7 +42,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Un adversaire est **projeté sur Barrevoudla** : JS de Force **18**, **réussi** : il encaisse le choc.
    - Barrevoudla reçoit **16 dégâts contondants** (pas en Rage) : 67 → **51 PV**.
    - Barrevoudla entre en **Rage** (2 / 3 restantes) : **Accès sauvage 5** : toute créature qui le touche avec un jet d'attaque subit **1d6 dégâts de force**.
-   - Barrevoudla attaque **2 fois à mains nues** contre **Brok** : **8 dégâts** au total.
+   - Barrevoudla attaque **2 fois à mains nues** contre **Brok** : **une seule touche**, pour **8 dégâts**.
 22. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
