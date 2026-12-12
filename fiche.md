@@ -67,7 +67,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 0/3 | 1 au repos court, toutes au repos long | En Rage (dernier combat de l'arène, session 7), Accès sauvage 3 : esprit explosif réactivable par une action bonus. 0 charge restante |
+| Rage | 0/3 | 1 au repos court, toutes au repos long | Rage terminée avec la fin du dernier combat de l'arène (session 7) : 0 charge restante |
 | Souffle | 1/3 | repos long | 1 en l'air à l'entrée de l'arène, 1 sur Ambroise, Sylve et Corentin (session 7) : 1 restant(s) |
 | Vol draconique | 1/1 | repos long |  |
 | Conscience magique | 3/3 | repos long |  |
@@ -139,14 +139,14 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène, dernier combat. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
+Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : les Pierres écarlates remportent le tournoi de l'arène. Barrevoudla et Mineruva font le spectacle autour du cadavre de Basil. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
 
 ### Quêtes
 
 - Offrir l'alliance à la harpie (accomplie en session 6)
 - Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
-- Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain
+- Tournoi de l'arène d'Astera : remporté par les Pierres écarlates (Barrevoudla : « la Sueur rouge »), session 7
 - Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)
 - Acheter chez un vendeur d'artefacts (indiqué par la capitaine) un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif ; piste : « Ulric dans les bas-fonds » (dernier mot de Billy)
 

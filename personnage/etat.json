@@ -31,7 +31,7 @@
     ],
     "immunites": [],
     "vulnerabilites": [],
-    "en_combat": true
+    "en_combat": false
   },
   "sens": {
     "perception_passive": 10,
@@ -132,8 +132,8 @@
       "cases_cochees": 3,
       "restant": 0,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "En Rage (dernier combat de l'arène, session 7), Accès sauvage 3 : esprit explosif réactivable par une action bonus. 0 charge restante",
-      "en_cours": true
+      "notes": "Rage terminée avec la fin du dernier combat de l'arène (session 7) : 0 charge restante",
+      "en_cours": false
     },
     {
       "nom": "Souffle",

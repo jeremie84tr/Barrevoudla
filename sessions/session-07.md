@@ -69,7 +69,9 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Tour suivant : Barrevoudla frappe **la Montagne** 2 fois à la massue : **9** et **11 dégâts contondants**. Nouvelle **pixie** (action bonus) : **6 dégâts de force**. Total du tour : **26** (31 depuis le début du combat). Basil ne le regarde pas à ce tour.
    - **La Montagne est KO**. **Basil** continue de combattre.
    - Barrevoudla frappe **Basil** 2 fois à la massue : **6** et **11 dégâts contondants**, plus **1 dégât de force** de la pixie (**18** au total).
-28. *(à compléter en cours de session)*
+   - **Basil est KO** : le basilic, censé être increvable, s'est fait démolir. **Les Pierres écarlates remportent le tournoi.**
+28. **Le spectacle** : Barrevoudla et **Mineruva** font le spectacle autour du cadavre du basilic.
+29. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
@@ -84,7 +86,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 | Corentin | Guerrier, adversaire au tournoi (2ᵉ combat) | Vaincu par Gromli, son équipe se rend |
 | Croc | Loup, familier de l'équipe adverse (2ᵉ combat) | S'est rendu avec son équipe |
 | La Montagne | Humanoïde, adversaire au tournoi (dernier combat) | KO |
-| Basil | Basilic à six pattes, adversaire au tournoi (dernier combat) | En combat |
+| Basil | Basilic à six pattes, adversaire au tournoi (dernier combat) | Mort |
 | Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
 | Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
