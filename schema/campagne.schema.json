@@ -28,6 +28,10 @@
       "format": "date",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
     },
+    "annee_en_jeu": {
+      "type": "integer",
+      "description": "Année en cours dans le monde de la campagne"
+    },
     "statut": {
       "type": "string"
     },

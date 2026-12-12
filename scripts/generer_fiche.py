@@ -46,7 +46,8 @@ def generer():
           f"{i['espece']} {i['lignee'].lower()} · {i['classe']} ({i['sous_classe']}) niveau {e['niveau']['niveau']} · "
           f"{i['historique']} · {i['alignement']}",
           f"Joueur : {i['joueur']} · Campagne : {camp['nom']} (MJ {camp['mj']}) · "
-          f"Session {camp['session']}, mise à jour le {camp['date_maj']}", "",
+          f"Session {camp['session']}, mise à jour le {camp['date_maj']}"
+          + (f" · Année en jeu : {camp['annee_en_jeu']}" if camp.get("annee_en_jeu") else ""), "",
           "## Combat", ""]
     L += tableau(["PV", "PV temp.", "CA", "Initiative", "Vitesse", "Maîtrise", "Perception passive"],
                  [[f"{c['pv_actuels']}/{c['pv_max']}", c["pv_temporaires"], c["classe_armure"],

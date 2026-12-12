@@ -3,7 +3,7 @@
 > Fichier généré par `scripts/generer_fiche.py` : ne pas modifier à la main.
 
 Drakéide rouge · Barbare (Magie sauvage) niveau 5 · Fermier · Chaotique bon
-Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas Urban) · Session 7, mise à jour le 2026-12-12
+Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas Urban) · Session 7, mise à jour le 2026-12-12 · Année en jeu : 1707
 
 ## Combat
 
