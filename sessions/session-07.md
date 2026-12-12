@@ -43,7 +43,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Barrevoudla reçoit **16 dégâts contondants** (pas en Rage) : 67 → **51 PV**.
    - Barrevoudla entre en **Rage** (2 / 3 restantes) : **Accès sauvage 5** : toute créature qui le touche avec un jet d'attaque subit **1d6 dégâts de force**.
    - Barrevoudla attaque **2 fois à mains nues** contre **Brok** : **une seule touche**, pour **8 dégâts**.
-   - Barrevoudla inflige **14 dégâts supplémentaires** à Brok (22 au total).
+   - Nouveau tour : **2 attaques à mains nues** contre Brok, **14 dégâts** (22 au total).
 22. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
