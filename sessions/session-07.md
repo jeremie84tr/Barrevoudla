@@ -42,6 +42,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Un adversaire est **projeté sur Barrevoudla** : JS de Force **18**, **réussi** : il encaisse le choc.
    - Barrevoudla reçoit **16 dégâts contondants** (pas en Rage) : 67 → **51 PV**.
    - Barrevoudla entre en **Rage** (2 / 3 restantes) : **Accès sauvage 5** : toute créature qui le touche avec un jet d'attaque subit **1d6 dégâts de force**.
+   - Barrevoudla attaque **2 fois à mains nues** contre **Brok** : **8 dégâts** au total.
 22. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
@@ -49,6 +50,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 | Nom | Rôle | Statut |
 |---|---|---|
 | La capitaine | Capitaine du bateau du groupe | Indique un vendeur d'artefacts pour lever le voile de brouillard |
+| Brok | Adversaire au tournoi de l'arène | En combat |
 | Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
 | Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
