@@ -45,6 +45,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Barrevoudla attaque **2 fois à mains nues** contre **Brok** : **une seule touche**, pour **8 dégâts**.
    - Nouveau tour : **2 attaques à mains nues** contre Brok, **14 dégâts** (22 au total).
    - Barrevoudla reçoit **22 dégâts contondants**, divisés par deux par la Rage : **11 dégâts** (51 → **40 PV**).
+   - **Accès sauvage 5** : **Magda**, l'attaquante, subit **5 dégâts de force** en retour.
 22. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
