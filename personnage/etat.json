@@ -31,7 +31,7 @@
     ],
     "immunites": [],
     "vulnerabilites": [],
-    "en_combat": true
+    "en_combat": false
   },
   "sens": {
     "perception_passive": 10,
@@ -125,8 +125,8 @@
       "cases_cochees": 2,
       "restant": 1,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "En Rage (2ᵉ combat de l'arène, session 7), Accès sauvage 1 : nécrotique sur les ennemis à 9 m (JS CON), PV temporaires. 1 charge(s) restante(s)",
-      "en_cours": true
+      "notes": "Rage terminée avec la fin du deuxième combat de l'arène (session 7) : 1 charge(s) restante(s)",
+      "en_cours": false
     },
     {
       "nom": "Souffle",

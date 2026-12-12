@@ -66,7 +66,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 1/3 | 1 au repos court, toutes au repos long | En Rage (2ᵉ combat de l'arène, session 7), Accès sauvage 1 : nécrotique sur les ennemis à 9 m (JS CON), PV temporaires. 1 charge(s) restante(s) |
+| Rage | 1/3 | 1 au repos court, toutes au repos long | Rage terminée avec la fin du deuxième combat de l'arène (session 7) : 1 charge(s) restante(s) |
 | Souffle | 1/3 | repos long | 1 en l'air à l'entrée de l'arène, 1 sur Ambroise, Sylve et Corentin (session 7) : 1 restant(s) |
 | Vol draconique | 1/1 | repos long |  |
 | Conscience magique | 3/3 | repos long |  |
@@ -138,7 +138,7 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène, deuxième combat. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
+Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène, deux combats gagnés. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
 
 ### Quêtes
 

@@ -35,9 +35,9 @@
     "Bas-fonds d'Astera : on y trouverait Ulric (pas encore visité)"
   ],
   "situation_actuelle": {
-    "en_combat": true,
+    "en_combat": false,
     "lieu": "Arène d'Astera, tournoi",
-    "notes": "Session 7 : tournoi de l'arène, deuxième combat. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.",
-    "adversaire": "Ambroise (mage), Sylve (druidesse), Corentin (guerrier) et leur familier Croc (loup) : deuxième combat de l'arène"
+    "notes": "Session 7 : tournoi de l'arène, deux combats gagnés. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.",
+    "adversaire": "Ambroise, Sylve, Corentin et Croc : se sont rendus (deuxième combat de l'arène)"
   }
 }
