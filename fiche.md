@@ -9,7 +9,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | PV | PV temp. | CA | Initiative | Vitesse | Maîtrise | Perception passive |
 |---|---|---|---|---|---|---|
-| 40/67 | 0 | 14 | +2 | 12 m | +3 | 10 |
+| 38/67 | 0 | 14 | +2 | 12 m | +3 | 10 |
 
 - Dés de vie : 5/5 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
