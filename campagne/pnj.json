@@ -82,6 +82,12 @@
       "role": "Capitaine du bateau du groupe",
       "statut": "Rencontrée (session 7)",
       "notes": "De retour au bateau (session 7), indique au groupe où trouver un vendeur d'artefacts pour acheter un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif."
+    },
+    {
+      "nom": "Vendeur d'artefacts",
+      "role": "Marchand d'artefacts indiqué par la capitaine (Astera)",
+      "statut": "Rencontré (session 7)",
+      "notes": "Selon Christophe, il a le regard fuyant. Le monocle de bourge révèle qu'il est « con comme une brique » : bien moins intelligent que Barrevoudla, qui a donc l'avantage aux tests de Charisme contre lui."
     }
   ],
   "creatures": [

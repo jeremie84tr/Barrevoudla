@@ -137,7 +137,7 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Astera, de retour au bateau. Session 7 : de retour au bateau. La capitaine a indiqué où trouver un vendeur d'artefacts pour lever le voile de brouillard. Le tournoi de l'arène a lieu demain.
+Session 7 en cours. Lieu : Astera, chez le vendeur d'artefacts. Session 7 : chez le vendeur d'artefacts (regard fuyant, très peu intelligent) pour acheter l'artefact qui lève le voile de brouillard. Le tournoi de l'arène a lieu demain.
 
 ### Quêtes
 
@@ -165,6 +165,7 @@ Session 7 en cours. Lieu : Astera, de retour au bateau. Session 7 : de retour au
 | Expert d'Astera | Expert en objets, à Astera | Rencontré (session 6) |
 | Vendeur du Coin dur | Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera) | Rencontré (session 7) : échange conclu |
 | La capitaine du navire | Capitaine du bateau du groupe | Rencontrée (session 7) |
+| Vendeur d'artefacts | Marchand d'artefacts indiqué par la capitaine (Astera) | Rencontré (session 7) |
 
 ### Créatures
 

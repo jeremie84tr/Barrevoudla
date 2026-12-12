@@ -26,13 +26,15 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 7. **L'échange** : le groupe choisit la cloche et les anneaux, et **paie 245 po** au vendeur en plus du bâton. **Christophe** prend la cloche, Barrevoudla prend les **anneaux du maître et du soumis** (anneau, rare : quand le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis reproduit ses gestes ; deux anneaux visuellement identiques, portables uniquement par des humanoïdes). Les 245 po sont payées à 50/50 avec Christophe : **-122,5 po** pour Barrevoudla (la monnaie est comptée uniquement en po). Les deux anneaux étant indiscernables, Barrevoudla ne sait pas lequel est le maître : ce sera son jeu avec ses victimes, soit il les contrôle, soit elles le contrôlent.
 8. **Le monocle de bourge** : Gromli achète un **monocle de bourge** (objet merveilleux, peu commun : en regardant une cible, révèle son score d'Intelligence ; avantage aux tests de Charisme contre une cible moins intelligente, désavantage contre une plus intelligente). Il le **prête à Barrevoudla**, le plus intelligent du groupe.
 9. **Retour au bateau** : la **capitaine** indique au groupe où trouver un **vendeur d'artefacts**, pour acheter un nouvel artefact capable de **lever le voile de brouillard** qui empêche le navire de passer vers son objectif.
-10. *(à compléter en cours de session)*
+10. **Le vendeur d'artefacts** : selon **Christophe**, il a le **regard fuyant**. Avec le **monocle de bourge**, Barrevoudla découvre qu'il est **con comme une brique** : moins intelligent que lui, il lui donne l'**avantage aux tests de Charisme** contre le vendeur.
+11. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
 | Nom | Rôle | Statut |
 |---|---|---|
 | La capitaine | Capitaine du bateau du groupe | Indique un vendeur d'artefacts pour lever le voile de brouillard |
+| Vendeur d'artefacts | Marchand indiqué par la capitaine | Regard fuyant ; très peu intelligent (monocle) |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
 
 ## État de Barrevoudla en fin de session
