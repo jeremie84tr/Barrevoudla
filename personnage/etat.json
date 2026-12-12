@@ -7,13 +7,13 @@
   },
   "combat": {
     "pv_max": 53,
-    "pv_actuels": 1,
+    "pv_actuels": 53,
     "pv_temporaires": 0,
     "des_de_vie": {
       "type": "d12",
       "total": 4,
       "restants": 4,
-      "note": "Réinitialisés au début de la session 6"
+      "note": "Tous récupérés (repos long à Astera, début de session 7)"
     },
     "classe_armure": 14,
     "initiative": 2,
@@ -113,19 +113,19 @@
     {
       "nom": "Rage",
       "max": 3,
-      "cases_cochees": 1,
-      "restant": 2,
+      "cases_cochees": 0,
+      "restant": 3,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "Rage terminée (Barrevoudla assommé, session 6) : 2 charges restantes",
+      "notes": "Toutes récupérées (repos long à Astera, session 7)",
       "en_cours": false
     },
     {
       "nom": "Souffle",
       "max": 2,
-      "cases_cochees": 1,
-      "restant": 1,
+      "cases_cochees": 0,
+      "restant": 2,
       "recharge": "repos long",
-      "notes": "Stats réinitialisées en début de session 6. Utilisé contre les abordeurs : 1 charge restante"
+      "notes": "Toutes récupérées (repos long à Astera, session 7)"
     },
     {
       "nom": "Conscience magique",

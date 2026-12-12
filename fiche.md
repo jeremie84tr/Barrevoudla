@@ -3,13 +3,13 @@
 > Fichier généré par `scripts/generer_fiche.py` : ne pas modifier à la main.
 
 Drakéide rouge · Barbare (Magie sauvage) niveau 4 · Fermier · Chaotique bon
-Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas Urban) · Session 6, mise à jour le 2026-11-21
+Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas Urban) · Session 7, mise à jour le 2026-12-12
 
 ## Combat
 
 | PV | PV temp. | CA | Initiative | Vitesse | Maîtrise | Perception passive |
 |---|---|---|---|---|---|---|
-| 1/53 | 0 | 14 | +2 | 9 m | +2 | 10 |
+| 53/53 | 0 | 14 | +2 | 9 m | +2 | 10 |
 
 - Dés de vie : 4/4 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
@@ -65,8 +65,8 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 2/3 | 1 au repos court, toutes au repos long | Rage terminée (Barrevoudla assommé, session 6) : 2 charges restantes |
-| Souffle | 1/2 | repos long | Stats réinitialisées en début de session 6. Utilisé contre les abordeurs : 1 charge restante |
+| Rage | 3/3 | 1 au repos court, toutes au repos long | Toutes récupérées (repos long à Astera, session 7) |
+| Souffle | 2/2 | repos long | Toutes récupérées (repos long à Astera, session 7) |
 | Conscience magique | 2/2 | repos long |  |
 | Le maudit bâton | 2/2 | 2 à l'aube | 2 charges restantes |
 
@@ -133,7 +133,7 @@ Monnaie : 160 po, 0 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6)
 
 ## Situation actuelle
 
-Session 6 terminée. Lieu : Astera, ville portuaire bâtie sur de nombreuses ruines. Fin de la session 6. Le groupe est à Astera. Barrevoudla a refusé de vendre le maudit bâton 250 po et est inscrit au tournoi de l'arène, qui a lieu le lendemain.
+Session 7 en cours. Lieu : Astera, ville portuaire bâtie sur de nombreuses ruines. Début de la session 7. Repos long à Astera, la veille du tournoi de l'arène.
 
 ### Quêtes
 

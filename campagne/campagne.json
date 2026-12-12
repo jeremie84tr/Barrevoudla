@@ -1,9 +1,9 @@
 {
   "nom": "Halloween sur l'île de Corvelune",
   "mj": "Nicolas Urban",
-  "session": 6,
-  "date_maj": "2026-11-21",
-  "statut": "Session 6 terminée",
+  "session": 7,
+  "date_maj": "2026-12-12",
+  "statut": "Session 7 en cours",
   "quetes": [
     "Offrir l'alliance à la harpie (accomplie en session 6)",
     "Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)",
@@ -31,6 +31,6 @@
   "situation_actuelle": {
     "en_combat": false,
     "lieu": "Astera, ville portuaire bâtie sur de nombreuses ruines",
-    "notes": "Fin de la session 6. Le groupe est à Astera. Barrevoudla a refusé de vendre le maudit bâton 250 po et est inscrit au tournoi de l'arène, qui a lieu le lendemain."
+    "notes": "Début de la session 7. Repos long à Astera, la veille du tournoi de l'arène."
   }
 }
