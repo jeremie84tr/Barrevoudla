@@ -59,7 +59,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - **Croc** mord Barrevoudla : **5 dégâts perforants**, divisés par deux par la Rage : **2 dégâts** (40 → **38 PV**), et le loup le **fait tomber à terre**.
    - Barrevoudla **se relève** et frappe **Corentin** 2 fois à mains nues : **6** et **8 dégâts** (14).
    - **Gromli** met **Corentin** à terre. Les adversaires **se rendent** : **deuxième victoire**. Barrevoudla termine à **38 / 67 PV**, sa Rage prend fin.
-26. *(à compléter en cours de session)*
+26. **Le dernier adversaire** : le groupe découvre son prochain et dernier adversaire du tournoi : un **basilic à six pattes**, qui a **anéanti** son adversaire précédent.
+27. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
@@ -81,6 +82,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 *(à compléter)*
 
 ## À suivre
+- Dernier combat du tournoi : le basilic à six pattes.
 - Trouver **Ulric dans les bas-fonds** pour l'artefact qui lève le voile de brouillard.
 - Le tournoi de l'arène d'Astera.
 - La réponse de la harpie pour le rendez-vous autour de la gnôle.
