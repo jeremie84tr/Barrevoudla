@@ -55,7 +55,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Il entre en **Rage** (1 / 3 restante) : **Accès sauvage 1** : les 3 adversaires subissent **4 dégâts nécrotiques** de plus. Barrevoudla gagne 1d12 (**1**) + 5 = **6 PV temporaires**.
    - Barrevoudla reçoit **5 dégâts perforants**, divisés par deux par la Rage : **2 dégâts**, absorbés par les PV temporaires (6 → **4**). Toujours **46 PV**.
    - Barrevoudla reçoit **21 dégâts contondants**, divisés par deux par la Rage : **10 dégâts** : les 4 PV temporaires tombent, puis 46 → **40 PV**.
-   - Barrevoudla inflige **17 dégâts** à **Corentin**.
+   - Barrevoudla inflige **17 dégâts** à **Corentin**, à mains nues.
 26. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
