@@ -137,7 +137,7 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Astera, Brumes d'Ys, boutique « le Coin dur ». Session 7 : le groupe est dans le quartier des Brumes d'Ys. Le tournoi de l'arène (Barrevoudla : « la Sueur rouge » ; groupe : « les Pierres écarlates ») a lieu demain.
+Session 7 en cours. Lieu : Astera, de retour au bateau. Session 7 : de retour au bateau. La capitaine a indiqué où trouver un vendeur d'artefacts pour lever le voile de brouillard. Le tournoi de l'arène a lieu demain.
 
 ### Quêtes
 
@@ -146,6 +146,7 @@ Session 7 en cours. Lieu : Astera, Brumes d'Ys, boutique « le Coin dur ». Sess
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
 - Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain
 - Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)
+- Acheter chez un vendeur d'artefacts (indiqué par la capitaine) un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif
 
 ### PNJ
 
@@ -163,6 +164,7 @@ Session 7 en cours. Lieu : Astera, Brumes d'Ys, boutique « le Coin dur ». Sess
 | Ysambre | Guérisseuse | Bannie par le capitaine Vonn |
 | Expert d'Astera | Expert en objets, à Astera | Rencontré (session 6) |
 | Vendeur du Coin dur | Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera) | Rencontré (session 7) : échange conclu |
+| La capitaine du navire | Capitaine du bateau du groupe | Rencontrée (session 7) |
 
 ### Créatures
 

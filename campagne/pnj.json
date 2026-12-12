@@ -76,6 +76,12 @@
       "role": "Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera)",
       "statut": "Rencontré (session 7) : échange conclu",
       "notes": "A reçu le maudit bâton et 245 po en échange de la cloche qui invoque un esclave une fois par jour et de la paire d'anneaux du maître et du soumis (session 7). Autre offre déclinée : un cacatoès traducteur (toutes les langues)."
+    },
+    {
+      "nom": "La capitaine du navire",
+      "role": "Capitaine du bateau du groupe",
+      "statut": "Rencontrée (session 7)",
+      "notes": "De retour au bateau (session 7), indique au groupe où trouver un vendeur d'artefacts pour acheter un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif."
     }
   ],
   "creatures": [

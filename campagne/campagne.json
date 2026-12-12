@@ -9,7 +9,8 @@
     "Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)",
     "Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)",
     "Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain",
-    "Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)"
+    "Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)",
+    "Acheter chez un vendeur d'artefacts (indiqué par la capitaine) un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif"
   ],
   "lieux": [
     "Île de départ (sessions 1 à 4, tutoriel) : camps de gobelins à l'est et à l'ouest, fort du nord (château des gobelins), forêt et massifs dangereux au centre, harpies",
@@ -27,11 +28,12 @@
     "Astera : ville portuaire bâtie sur de nombreuses ruines (arrivée en session 6)",
     "Arène d'Astera : tournoi auquel Barrevoudla est inscrit (session 6)",
     "Brumes d'Ys : quartier d'Astera, où se trouve la boutique du Coin dur (visité en session 7)",
-    "Le Coin dur : boutique d'objets magiques dans le quartier des Brumes d'Ys (session 7)"
+    "Le Coin dur : boutique d'objets magiques dans le quartier des Brumes d'Ys (session 7)",
+    "Voile de brouillard : empêche le navire de passer vers son objectif (session 7)"
   ],
   "situation_actuelle": {
     "en_combat": false,
-    "lieu": "Astera, Brumes d'Ys, boutique « le Coin dur »",
-    "notes": "Session 7 : le groupe est dans le quartier des Brumes d'Ys. Le tournoi de l'arène (Barrevoudla : « la Sueur rouge » ; groupe : « les Pierres écarlates ») a lieu demain."
+    "lieu": "Astera, de retour au bateau",
+    "notes": "Session 7 : de retour au bateau. La capitaine a indiqué où trouver un vendeur d'artefacts pour lever le voile de brouillard. Le tournoi de l'arène a lieu demain."
   }
 }
