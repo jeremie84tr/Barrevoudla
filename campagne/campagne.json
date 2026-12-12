@@ -8,7 +8,7 @@
     "Offrir l'alliance à la harpie (accomplie en session 6)",
     "Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)",
     "Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)",
-    "Tournoi de l'arène d'Astera : Barrevoudla est inscrit, le tournoi a lieu demain",
+    "Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain",
     "Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton"
   ],
   "lieux": [
@@ -26,11 +26,11 @@
     "Pont du bateau : combat maritime puis abordage (session 6)",
     "Astera : ville portuaire bâtie sur de nombreuses ruines (arrivée en session 6)",
     "Arène d'Astera : tournoi auquel Barrevoudla est inscrit (session 6)",
-    "Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton (pas encore visité)"
+    "Brumes d'Ys : quartier d'Astera ; un expert pourrait y être intéressé par le maudit bâton (visité en session 7)"
   ],
   "situation_actuelle": {
     "en_combat": false,
-    "lieu": "Arène d'Astera, tournoi",
-    "notes": "Session 7 : tournoi de l'arène d'Astera. Barrevoudla combat sous le nom de « la Sueur rouge », le groupe sous celui des « Pierres écarlates »."
+    "lieu": "Astera, quartier des Brumes d'Ys",
+    "notes": "Session 7 : le groupe est dans le quartier des Brumes d'Ys. Le tournoi de l'arène (Barrevoudla : « la Sueur rouge » ; groupe : « les Pierres écarlates ») a lieu demain."
   }
 }

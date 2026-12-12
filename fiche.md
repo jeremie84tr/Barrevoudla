@@ -137,14 +137,14 @@ Monnaie : 160 po, 0 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6)
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène d'Astera. Barrevoudla combat sous le nom de « la Sueur rouge », le groupe sous celui des « Pierres écarlates ».
+Session 7 en cours. Lieu : Astera, quartier des Brumes d'Ys. Session 7 : le groupe est dans le quartier des Brumes d'Ys. Le tournoi de l'arène (Barrevoudla : « la Sueur rouge » ; groupe : « les Pierres écarlates ») a lieu demain.
 
 ### Quêtes
 
 - Offrir l'alliance à la harpie (accomplie en session 6)
 - Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
-- Tournoi de l'arène d'Astera : Barrevoudla est inscrit, le tournoi a lieu demain
+- Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain
 - Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton
 
 ### PNJ
