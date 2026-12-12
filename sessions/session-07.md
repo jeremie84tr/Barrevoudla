@@ -17,7 +17,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 
 1. **Niveau 5** : bonus de maîtrise +3, 67 PV, 5d12, Vitesse 12 m. Nouvelles aptitudes : Attaque supplémentaire, Déplacement rapide, Vol draconique. Souffle à 2d10 (DD 13, 3 utilisations).
 2. **Repos long** à Astera, la veille du tournoi : Barrevoudla récupère tous ses PV, dés de vie et ressources.
-3. *(à compléter en cours de session)*
+3. **L'arène** : Barrevoudla entre dans l'arène sous le nom de **« la Sueur rouge »**. Le groupe se présente sous le nom des **« Pierres écarlates »**.
+4. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 

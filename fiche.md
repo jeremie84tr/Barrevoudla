@@ -137,7 +137,7 @@ Monnaie : 160 po, 0 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6)
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Astera, ville portuaire bâtie sur de nombreuses ruines. Début de la session 7. Repos long à Astera, la veille du tournoi de l'arène.
+Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène d'Astera. Barrevoudla combat sous le nom de « la Sueur rouge », le groupe sous celui des « Pierres écarlates ».
 
 ### Quêtes
 
