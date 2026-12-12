@@ -51,11 +51,11 @@
       "notes": ""
     },
     {
-      "nom": "Aubéclat (épée légendaire)",
-      "bonus_attaque": 6,
-      "degats": "2d6+3",
+      "nom": "Aubéclat (épée légendaire II, +1)",
+      "bonus_attaque": 7,
+      "degats": "2d6+4",
       "type_degats": "contondants",
-      "notes": "Maillet d'armes, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants."
+      "notes": "Maillet d'armes +1, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. Cristal rouge allumé : +1 attaque et dégâts."
     },
     {
       "nom": "Souffle",

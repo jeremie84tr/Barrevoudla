@@ -58,7 +58,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 |---|---|---|---|
 | Attaque basée sur la Force | +6 | +3 | +2 dégâts supplémentaires en Rage (inclus : +3 de base sans Rage) |
 | Attaque basée sur la Dextérité | +5 | +2 |  |
-| Aubéclat (épée légendaire) | +6 | 2d6+3 contondants | Maillet d'armes, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. |
+| Aubéclat (épée légendaire II, +1) | +7 | 2d6+4 contondants | Maillet d'armes +1, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. Cristal rouge allumé : +1 attaque et dégâts. |
 | Souffle | – | 2d10 (3d10 au niveau 11) feu | Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 13, moitié si réussi. |
 
 ## Ressources
@@ -109,9 +109,9 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 ## Équipement
 
-Équipé : Aubéclat (épée dans son rocher, légèrement éveillée), Anneau de saut, Torche, Sac de couchage, Monocle de bourge
+Équipé : Aubéclat (épée dans son rocher II), Anneau de saut, Torche, Sac de couchage, Monocle de bourge
 
-- **Aubéclat (épée dans son rocher, légèrement éveillée)** (Arme : Maillet d'armes · Légendaire · 10 kg) : Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau, l'un d'eux scintille d'une lueur bleue (10 petits cristaux, l'un d'eux scintille très légèrement).
+- **Aubéclat (épée dans son rocher II)** (Arme : Maillet d'armes · Légendaire · 10 kg) : Arme +1. Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau. L'un d'eux scintille d'une lueur bleue. Un autre scintille d'une lueur rouge.
 - **Anneau de saut** (Anneau · Peu commun · 390 po) : Porté, permet de lancer le sort Saut depuis l'anneau par une action bonus, à volonté, mais uniquement sur soi-même.
 - **Anneaux du maître et du soumis** (Anneau (paire) · Rare) : Ces anneaux ne peuvent être portés que par des humanoïdes. Lorsque le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis effectue exactement les mêmes gestes que le bras portant l'anneau du maître, dans la limite de ce qui est physiquement possible. Le porteur de l'anneau du maître ne peut pas faire soulever un objet lourd si le porteur de l'anneau du soumis est trop faible. Les deux anneaux sont visuellement identiques. *Barrevoudla ne sait pas lequel des deux anneaux est celui du maître : c'est son jeu avec ses victimes, il en enfile un et passe l'autre à sa victime ; soit il la contrôle, soit c'est elle qui le contrôle. Première utilisation (session 7, sur Billy) : Barrevoudla a tiré l'anneau du maître.*
 - **Torche** (1 pc) : Brûle 1 heure, lumière vive sur 6 m et lumière faible sur 6 m de plus. Peut servir d'arme courante de corps à corps : 1 dégât de feu si touche.
@@ -137,7 +137,7 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Astera, chez Billy, le vendeur d'artefacts. Session 7 : chez Billy, le vendeur d'artefacts (vieille connaissance de Christophe), pour acheter l'artefact qui lève le voile de brouillard. Christophe négocie. Le tournoi de l'arène a lieu demain.
+Session 7 en cours. Lieu : Astera, boutique de Billy. Session 7 : Billy est mort après avoir écrit « Ulric dans les bas-fonds ». Aubéclat passe au niveau II. Le tournoi de l'arène a lieu demain.
 
 ### Quêtes
 
@@ -146,7 +146,7 @@ Session 7 en cours. Lieu : Astera, chez Billy, le vendeur d'artefacts. Session 7
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
 - Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain
 - Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)
-- Acheter chez un vendeur d'artefacts (indiqué par la capitaine) un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif
+- Acheter chez un vendeur d'artefacts (indiqué par la capitaine) un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif ; piste : « Ulric dans les bas-fonds » (dernier mot de Billy)
 
 ### PNJ
 
@@ -165,7 +165,8 @@ Session 7 en cours. Lieu : Astera, chez Billy, le vendeur d'artefacts. Session 7
 | Expert d'Astera | Expert en objets, à Astera | Rencontré (session 6) |
 | Vendeur du Coin dur | Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera) | Rencontré (session 7) : échange conclu |
 | La capitaine du navire | Capitaine du bateau du groupe | Rencontrée (session 7) |
-| Billy | Vendeur d'artefacts indiqué par la capitaine (Astera), vieille connaissance de Christophe | Rencontré (session 7) : torturé, refuse de parler |
+| Billy | Vendeur d'artefacts indiqué par la capitaine (Astera), vieille connaissance de Christophe | Mort (tué par Barrevoudla, session 7) |
+| Ulric | Piste pour l'artefact qui lève le voile de brouillard | Pas encore rencontré |
 
 ### Créatures
 

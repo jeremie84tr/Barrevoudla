@@ -32,21 +32,25 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 12. **La capitaine** entre dans la boutique. **Billy** sait de quel artefact il s'agit : il l'a **vendu il y a 6 ans**, en **1701**.
 13. **Les anneaux** : Barrevoudla passe les anneaux du maître et du soumis : **Billy reçoit celui du soumis**, Barrevoudla contrôle donc son bras. Il lui fait prendre une **torche allumée** et se l'enfoncer dans l'anus, en menaçant d'aller jusqu'au bout s'il ne parle pas. Billy refuse de parler : Barrevoudla enfonce la torche jusqu'au bout, puis la retire et récupère les anneaux.
 14. **Intimidation** : Barrevoudla lui lance un regard intimidant : **échec**.
-15. *(à compléter en cours de session)*
+15. **La mort de Billy** : Barrevoudla lui enfonce une **seconde torche dans la gorge**, puis lui donne un papier et une plume. Billy dessine un **doigt d'honneur**. Barrevoudla lui **tranche une jambe** avec Aubéclat. Billy écrit **« Ulric dans les bas-fonds »** et **meurt**. Barrevoudla lui coupe la seconde jambe et **fixe les deux jambes au comptoir**, le cadavre visible derrière.
+16. **Aubéclat gagne un niveau** : elle devient l'**épée dans son rocher II**, arme **+1** (attaque +7, dégâts 2d6+4, toujours +1d4 radiants). Un **second cristal** du pommeau scintille désormais d'une **lueur rouge**, à côté du bleu.
+17. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
 | Nom | Rôle | Statut |
 |---|---|---|
 | La capitaine | Capitaine du bateau du groupe | Indique un vendeur d'artefacts pour lever le voile de brouillard |
-| Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Regard fuyant ; très peu intelligent (monocle) ; torturé par Barrevoudla, refuse de parler |
+| Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
+| Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
 
 ## État de Barrevoudla en fin de session
 *(à compléter)*
 
 ## À suivre
-- Trouver le vendeur d'artefacts et acheter l'artefact qui lève le voile de brouillard.
+- Trouver **Ulric dans les bas-fonds** pour l'artefact qui lève le voile de brouillard.
+- La réaction de Christophe et de la capitaine à la mort de Billy.
 - Le tournoi de l'arène d'Astera.
 - La réponse de la harpie pour le rendez-vous autour de la gnôle.
 - Ce qu'est devenu le capitaine mort-vivant.

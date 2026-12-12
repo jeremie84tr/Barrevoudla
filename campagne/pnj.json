@@ -40,7 +40,7 @@
       "statut": "Avec le groupe",
       "classe": "Moine",
       "espece": "Lutrien (loutre)",
-      "notes": "Possède la cloche qui invoque un esclave une fois par jour (échange du maudit bâton au Coin dur, session 7). A payé la moitié des 245 po versées au vendeur. Connaît Billy, le vendeur d'artefacts, et négocie avec lui (session 7)."
+      "notes": "Possède la cloche qui invoque un esclave une fois par jour (échange du maudit bâton au Coin dur, session 7). A payé la moitié des 245 po versées au vendeur. Connaissait Billy, le vendeur d'artefacts, et a négocié avec lui (session 7) ; Billy a ensuite été tué par Barrevoudla."
     },
     {
       "nom": "Capitaine Vonn",
@@ -86,8 +86,14 @@
     {
       "nom": "Billy",
       "role": "Vendeur d'artefacts indiqué par la capitaine (Astera), vieille connaissance de Christophe",
-      "statut": "Rencontré (session 7) : torturé, refuse de parler",
-      "notes": "Selon Christophe, il a le regard fuyant. Le monocle de bourge révèle qu'il est « con comme une brique » : bien moins intelligent que Barrevoudla, qui a donc l'avantage aux tests de Charisme contre lui. Barrevoudla a tenté de l'intimider, sans succès. Christophe le connaissait : ils évoquent le passé et Christophe négocie. Quand la capitaine entre dans la boutique, il sait de quel artefact il s'agit : il l'a vendu il y a 6 ans, en 1701. Torturé par Barrevoudla avec les anneaux du maître et du soumis (Billy portait celui du soumis) et une torche allumée : il refuse toujours de parler. Un regard intimidant de Barrevoudla échoue ensuite."
+      "statut": "Mort (tué par Barrevoudla, session 7)",
+      "notes": "Selon Christophe, il a le regard fuyant. Le monocle de bourge révèle qu'il est « con comme une brique » : bien moins intelligent que Barrevoudla, qui a donc l'avantage aux tests de Charisme contre lui. Barrevoudla a tenté de l'intimider, sans succès. Christophe le connaissait : ils évoquent le passé et Christophe négocie. Quand la capitaine entre dans la boutique, il sait de quel artefact il s'agit : il l'a vendu il y a 6 ans, en 1701. Torturé par Barrevoudla avec les anneaux du maître et du soumis (Billy portait celui du soumis) et une torche allumée : il refuse toujours de parler. Un regard intimidant de Barrevoudla échoue ensuite. Barrevoudla lui enfonce une seconde torche dans la gorge et lui tend papier et plume : Billy dessine un doigt d'honneur. Barrevoudla lui tranche une jambe avec Aubéclat ; Billy écrit « Ulric dans les bas-fonds » et meurt. Barrevoudla lui coupe la seconde jambe et fixe les deux jambes au comptoir, le cadavre visible derrière."
+    },
+    {
+      "nom": "Ulric",
+      "role": "Piste pour l'artefact qui lève le voile de brouillard",
+      "statut": "Pas encore rencontré",
+      "notes": "Dernier mot de Billy, écrit avant de mourir : « Ulric dans les bas-fonds » (session 7)."
     }
   ],
   "creatures": [

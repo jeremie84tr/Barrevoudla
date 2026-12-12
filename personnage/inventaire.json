@@ -1,6 +1,6 @@
 {
   "equipe": [
-    "Aubéclat (épée dans son rocher, légèrement éveillée)",
+    "Aubéclat (épée dans son rocher II)",
     "Anneau de saut",
     "Torche",
     "Sac de couchage",
@@ -8,7 +8,7 @@
   ],
   "inventaire": [
     {
-      "nom": "Aubéclat (épée dans son rocher, légèrement éveillée)",
+      "nom": "Aubéclat (épée dans son rocher II)",
       "type": "Arme : Maillet d'armes",
       "rarete": "Légendaire",
       "degats": "2d6 contondants",
@@ -17,7 +17,9 @@
         "Lourde"
       ],
       "masse": "10 kg",
-      "description": "Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau, l'un d'eux scintille d'une lueur bleue (10 petits cristaux, l'un d'eux scintille très légèrement)."
+      "description": "Arme +1. Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau. L'un d'eux scintille d'une lueur bleue. Un autre scintille d'une lueur rouge.",
+      "bonus": "+1",
+      "niveau": "II (atteint en session 7, après la mort de Billy)"
     },
     {
       "nom": "Anneau de saut",
@@ -73,7 +75,8 @@
     "nom": "Épée légendaire (Aubéclat)",
     "description": "L'épée ne reconnaît pas encore Barrevoudla comme son champion et refuse de se libérer. Il devra progressivement gagner l'intérêt de l'épée s'il veut un jour pouvoir la brandir sans s'encombrer du rocher qui va avec.",
     "aptitudes_debloquees": [
-      "Un cristal bleu allumé : +1d4 dégâts radiants."
+      "Un cristal bleu allumé : +1d4 dégâts radiants.",
+      "Un cristal rouge allumé (niveau II, session 7) : l'arme devient +1 (attaque et dégâts)."
     ]
   },
   "monnaie": {
