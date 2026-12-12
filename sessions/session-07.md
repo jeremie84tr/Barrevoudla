@@ -48,7 +48,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - **Accès sauvage 5** : **Magda**, l'attaquante, subit **5 dégâts de force** en retour.
    - **Victoire** : le groupe remporte le **premier combat** du tournoi. Barrevoudla termine à **40 / 67 PV**, sa Rage prend fin.
 22. **Le corridor** : avant le combat suivant, le groupe croise ses **prochains adversaires** dans le corridor. Ils comptent un **magicien** parmi eux.
-23. *(à compléter en cours de session)*
+23. **Un admirateur** : un spectateur offre une **potion** à Barrevoudla, qui récupère **6 PV** (40 → **46 PV**).
+24. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
