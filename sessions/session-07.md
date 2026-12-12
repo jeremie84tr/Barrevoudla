@@ -68,6 +68,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - **Basil** regarde Barrevoudla une fois au cours de ce premier tour.
    - Tour suivant : Barrevoudla frappe **la Montagne** 2 fois à la massue : **9** et **11 dégâts contondants**. Nouvelle **pixie** (action bonus) : **6 dégâts de force**. Total du tour : **26** (31 depuis le début du combat). Basil ne le regarde pas à ce tour.
    - **La Montagne est KO**. **Basil** continue de combattre.
+   - Barrevoudla frappe **Basil** 2 fois à la massue : **6** et **11 dégâts contondants**, plus **1 dégât de force** de la pixie (**18** au total).
 28. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
