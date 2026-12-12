@@ -3,7 +3,8 @@
     "Aubéclat (épée dans son rocher, légèrement éveillée)",
     "Anneau de saut",
     "Torche",
-    "Sac de couchage"
+    "Sac de couchage",
+    "Monocle de bourge"
   ],
   "inventaire": [
     {
@@ -47,12 +48,21 @@
       "nom": "Gnôle",
       "type": "Boisson alcoolisée",
       "description": "Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie."
+    },
+    {
+      "nom": "Monocle de bourge",
+      "type": "Objet merveilleux",
+      "rarete": "Peu commun",
+      "description": "En regardant une cible, vous pouvez décider de révéler son score d'Intelligence. Si la cible est moins intelligente que vous, vous obtenez l'avantage aux tests de Charisme contre elle. En revanche, si elle est plus intelligente, vous obtenez le désavantage.",
+      "citation": "« Regardez-le ce sale pauvre avec son manque d'éducation ! »",
+      "provenance": "Acheté par Gromli au Coin dur (session 7), prêté à Barrevoudla, le plus intelligent du groupe. Appartient à Gromli."
     }
   ],
   "objets_magiques": [
     "Aubéclat",
     "Anneau de saut",
-    "Anneaux du maître et du soumis"
+    "Anneaux du maître et du soumis",
+    "Monocle de bourge (prêté par Gromli)"
   ],
   "syntonise": [
     "Aubéclat",
@@ -66,11 +76,7 @@
     ]
   },
   "monnaie": {
-    "pc": 0,
-    "pa": 5,
-    "pe": 0,
-    "po": 282,
-    "pp": 0,
-    "note": "160 po obtenues en session 6 ; +122 po 5 pa en session 7 (moitié des 245 po de l'échange du maudit bâton, partagées avec Christophe)"
+    "po": 282.5,
+    "note": "Comptée uniquement en po. 160 po obtenues en session 6 ; +122,5 po en session 7 (moitié des 245 po de l'échange du maudit bâton, partagées avec Christophe)"
   }
 }

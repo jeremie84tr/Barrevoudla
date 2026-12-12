@@ -50,32 +50,15 @@
     "monnaie": {
       "type": "object",
       "required": [
-        "pc",
-        "pa",
-        "pe",
-        "po",
-        "pp"
+        "po"
       ],
+      "additionalProperties": false,
       "properties": {
-        "pc": {
-          "type": "integer",
-          "minimum": 0
-        },
-        "pa": {
-          "type": "integer",
-          "minimum": 0
-        },
-        "pe": {
-          "type": "integer",
-          "minimum": 0
-        },
         "po": {
-          "type": "integer",
-          "minimum": 0
-        },
-        "pp": {
-          "type": "integer",
-          "minimum": 0
+          "type": "number",
+          "minimum": 0,
+          "multipleOf": 0.5,
+          "description": "Toute la monnaie est comptée en pièces d'or"
         },
         "note": {
           "type": "string"

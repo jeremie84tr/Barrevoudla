@@ -109,7 +109,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 ## Équipement
 
-Équipé : Aubéclat (épée dans son rocher, légèrement éveillée), Anneau de saut, Torche, Sac de couchage
+Équipé : Aubéclat (épée dans son rocher, légèrement éveillée), Anneau de saut, Torche, Sac de couchage, Monocle de bourge
 
 - **Aubéclat (épée dans son rocher, légèrement éveillée)** (Arme : Maillet d'armes · Légendaire · 10 kg) : Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau, l'un d'eux scintille d'une lueur bleue (10 petits cristaux, l'un d'eux scintille très légèrement).
 - **Anneau de saut** (Anneau · Peu commun · 390 po) : Porté, permet de lancer le sort Saut depuis l'anneau par une action bonus, à volonté, mais uniquement sur soi-même.
@@ -117,8 +117,9 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 - **Torche** (1 pc) : Brûle 1 heure, lumière vive sur 6 m et lumière faible sur 6 m de plus. Peut servir d'arme courante de corps à corps : 1 dégât de feu si touche.
 - **Sac de couchage** (1 po) : Permet à une créature de taille Petite ou Moyenne de dormir. Réussite automatique aux jets de sauvegarde contre le froid extrême.
 - **Gnôle** (Boisson alcoolisée) : Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie.
+- **Monocle de bourge** (Objet merveilleux · Peu commun) : En regardant une cible, vous pouvez décider de révéler son score d'Intelligence. Si la cible est moins intelligente que vous, vous obtenez l'avantage aux tests de Charisme contre elle. En revanche, si elle est plus intelligente, vous obtenez le désavantage.
 
-Monnaie : 282 po, 5 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6 ; +122 po 5 pa en session 7 (moitié des 245 po de l'échange du maudit bâton, partagées avec Christophe))
+Monnaie : 282,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; +122,5 po en session 7 (moitié des 245 po de l'échange du maudit bâton, partagées avec Christophe))
 
 ## Règles à retenir
 

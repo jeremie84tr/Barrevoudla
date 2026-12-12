@@ -91,7 +91,7 @@ def generer():
         meta = " · ".join(str(o[k]) for k in ("type", "rarete", "valeur", "masse", "poids") if k in o)
         L.append(f"- **{o['nom']}**" + (f" ({meta})" if meta else "") + f" : {o.get('description', '')}")
     mo = inv["monnaie"]
-    L += ["", f"Monnaie : {mo['po']} po, {mo['pa']} pa, {mo['pc']} pc, {mo['pe']} pe, {mo['pp']} pp"
+    L += ["", f"Monnaie : {mo['po']:g} po".replace(".", ",")
           + (f" ({mo['note']})" if mo.get("note") else ""), ""]
     if e["notes"]:
         L += ["## Règles à retenir", ""] + [f"- {n}" for n in e["notes"]] + [""]
