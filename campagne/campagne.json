@@ -35,8 +35,9 @@
     "Bas-fonds d'Astera : on y trouverait Ulric (pas encore visité)"
   ],
   "situation_actuelle": {
-    "en_combat": false,
+    "en_combat": true,
     "lieu": "Arène d'Astera, tournoi",
-    "notes": "Session 7 : jour du tournoi. Les combattants sont dépossédés de leurs possessions : Barrevoudla n'a plus que ses pouvoirs (Rage, Souffle, Vol draconique, Accès sauvage, mains nues). Piste en attente : Ulric dans les bas-fonds."
+    "notes": "Session 7 : jour du tournoi. Les combattants sont dépossédés de leurs possessions : Barrevoudla n'a plus que ses pouvoirs (Rage, Souffle, Vol draconique, Accès sauvage, mains nues). Piste en attente : Ulric dans les bas-fonds.",
+    "adversaire": "3 combattants (tournoi de l'arène)"
   }
 }

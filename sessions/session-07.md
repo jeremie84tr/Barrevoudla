@@ -37,7 +37,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 17. **Réactions** : **Christophe**, qui s'était écarté pendant l'interrogatoire, est un peu secoué par la mort de son vieil ami. **La capitaine**, elle, juge que c'est **un bon débarras**.
 18. **Le tournoi** : le groupe entre dans l'arène. Les combattants sont **dépossédés de leurs possessions** : il ne reste à Barrevoudla que ses **pouvoirs**.
 19. **Entrée en scène** : en entrant dans l'arène, Barrevoudla crache un **Souffle** vers le ciel pour exciter la foule (Souffle : 2 / 3).
-20. *(à compléter en cours de session)*
+20. **Combat de l'arène** : **3 combattants** font face au groupe. Initiative de Barrevoudla : dé **9** (+2), soit **11**.
+21. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
