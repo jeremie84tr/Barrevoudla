@@ -65,7 +65,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 3/3 | 1 au repos court, toutes au repos long | Toutes récupérées (repos long à Astera, session 7) |
+| Rage | 2/3 | 1 au repos court, toutes au repos long | En Rage (arène, session 7), Accès sauvage 5 : toute créature qui le touche avec un jet d'attaque subit 1d6 force. 2 charge(s) restante(s) |
 | Souffle | 2/3 | repos long | 1 utilisé en l'air pour exciter la foule à l'entrée dans l'arène (session 7) : 2 restant(s) |
 | Vol draconique | 1/1 | repos long |  |
 | Conscience magique | 3/3 | repos long |  |

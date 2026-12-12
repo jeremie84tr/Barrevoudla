@@ -115,11 +115,11 @@
     {
       "nom": "Rage",
       "max": 3,
-      "cases_cochees": 0,
-      "restant": 3,
+      "cases_cochees": 1,
+      "restant": 2,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "Toutes récupérées (repos long à Astera, session 7)",
-      "en_cours": false
+      "notes": "En Rage (arène, session 7), Accès sauvage 5 : toute créature qui le touche avec un jet d'attaque subit 1d6 force. 2 charge(s) restante(s)",
+      "en_cours": true
     },
     {
       "nom": "Souffle",
