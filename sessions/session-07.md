@@ -60,7 +60,9 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Barrevoudla **se relève** et frappe **Corentin** 2 fois à mains nues : **6** et **8 dégâts** (14).
    - **Gromli** met **Corentin** à terre. Les adversaires **se rendent** : **deuxième victoire**. Barrevoudla termine à **38 / 67 PV**, sa Rage prend fin.
 26. **Le dernier adversaire** : le groupe découvre son prochain et dernier adversaire du tournoi : un **basilic à six pattes**, qui a **anéanti** son adversaire précédent.
-27. *(à compléter en cours de session)*
+27. **Dernier combat de l'arène** : face au groupe, **la Montagne** (humanoïde) et **Basil** (le basilic à six pattes). Initiative de Barrevoudla : dé **15** (+2), soit **17**. Barrevoudla commence à **38 / 67 PV**.
+   - *(à compléter)*
+28. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
@@ -74,6 +76,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 | Sylve | Druidesse, adversaire au tournoi (2ᵉ combat) | S'est rendue |
 | Corentin | Guerrier, adversaire au tournoi (2ᵉ combat) | Vaincu par Gromli, son équipe se rend |
 | Croc | Loup, familier de l'équipe adverse (2ᵉ combat) | S'est rendu avec son équipe |
+| La Montagne | Humanoïde, adversaire au tournoi (dernier combat) | En combat |
+| Basil | Basilic à six pattes, adversaire au tournoi (dernier combat) | En combat |
 | Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
 | Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
@@ -82,7 +86,6 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 *(à compléter)*
 
 ## À suivre
-- Dernier combat du tournoi : le basilic à six pattes.
 - Trouver **Ulric dans les bas-fonds** pour l'artefact qui lève le voile de brouillard.
 - Le tournoi de l'arène d'Astera.
 - La réponse de la harpie pour le rendez-vous autour de la gnôle.
