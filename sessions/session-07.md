@@ -46,6 +46,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Nouveau tour : **2 attaques à mains nues** contre Brok, **14 dégâts** (22 au total).
    - Barrevoudla reçoit **22 dégâts contondants**, divisés par deux par la Rage : **11 dégâts** (51 → **40 PV**).
    - **Accès sauvage 5** : **Magda**, l'attaquante, subit **5 dégâts de force** en retour.
+   - **Victoire** : le groupe remporte le **premier combat** du tournoi. Barrevoudla termine à **40 / 67 PV**, sa Rage prend fin.
 22. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
@@ -53,9 +54,9 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 | Nom | Rôle | Statut |
 |---|---|---|
 | La capitaine | Capitaine du bateau du groupe | Indique un vendeur d'artefacts pour lever le voile de brouillard |
-| Brok | Adversaire au tournoi de l'arène | En combat |
-| Durgi | Adversaire au tournoi de l'arène | En combat |
-| Magda | Adversaire au tournoi de l'arène | En combat |
+| Brok | Adversaire au tournoi de l'arène | Vaincu (premier combat) |
+| Durgi | Adversaire au tournoi de l'arène | Vaincu (premier combat) |
+| Magda | Adversaire au tournoi de l'arène | Vaincue (premier combat) |
 | Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
 | Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |

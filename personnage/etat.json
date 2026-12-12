@@ -31,7 +31,7 @@
     ],
     "immunites": [],
     "vulnerabilites": [],
-    "en_combat": true
+    "en_combat": false
   },
   "sens": {
     "perception_passive": 10,
@@ -125,8 +125,8 @@
       "cases_cochees": 1,
       "restant": 2,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "En Rage (arène, session 7), Accès sauvage 5 : toute créature qui le touche avec un jet d'attaque subit 1d6 force. 2 charge(s) restante(s)",
-      "en_cours": true
+      "notes": "Rage terminée avec la fin du premier combat de l'arène (session 7) : 2 charge(s) restante(s)",
+      "en_cours": false
     },
     {
       "nom": "Souffle",

@@ -66,7 +66,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 2/3 | 1 au repos court, toutes au repos long | En Rage (arène, session 7), Accès sauvage 5 : toute créature qui le touche avec un jet d'attaque subit 1d6 force. 2 charge(s) restante(s) |
+| Rage | 2/3 | 1 au repos court, toutes au repos long | Rage terminée avec la fin du premier combat de l'arène (session 7) : 2 charge(s) restante(s) |
 | Souffle | 2/3 | repos long | 1 utilisé en l'air pour exciter la foule à l'entrée dans l'arène (session 7) : 2 restant(s) |
 | Vol draconique | 1/1 | repos long |  |
 | Conscience magique | 3/3 | repos long |  |
@@ -138,7 +138,7 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : jour du tournoi. Les combattants sont dépossédés de leurs possessions : Barrevoudla n'a plus que ses pouvoirs (Rage, Souffle, Vol draconique, Accès sauvage, mains nues). Piste en attente : Ulric dans les bas-fonds.
+Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène, premier combat gagné contre Brok, Durgi et Magda. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
 
 ### Quêtes
 
