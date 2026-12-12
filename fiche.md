@@ -58,6 +58,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 |---|---|---|---|
 | Attaque basée sur la Force | +6 | +3 | +2 dégâts supplémentaires en Rage (inclus : +3 de base sans Rage) |
 | Attaque basée sur la Dextérité | +5 | +2 |  |
+| Mains nues | +6 | 1d4+3 contondants | Règle de la table : 1d4 de dégâts de base. En Rage : 1d4+5. |
 | Aubéclat (épée légendaire II, +1) | +7 | 2d6+4 contondants | Maillet d'armes +1, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. Cristal rouge allumé : +1 attaque et dégâts. |
 | Souffle | – | 2d10 (3d10 au niveau 11) feu | Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 13, moitié si réussi. |
 

@@ -53,6 +53,13 @@
       "notes": ""
     },
     {
+      "nom": "Mains nues",
+      "bonus_attaque": 6,
+      "degats": "1d4+3",
+      "type_degats": "contondants",
+      "notes": "Règle de la table : 1d4 de dégâts de base. En Rage : 1d4+5."
+    },
+    {
       "nom": "Aubéclat (épée légendaire II, +1)",
       "bonus_attaque": 7,
       "degats": "2d6+4",
