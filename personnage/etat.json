@@ -7,8 +7,8 @@
   },
   "combat": {
     "pv_max": 67,
-    "pv_actuels": 46,
-    "pv_temporaires": 4,
+    "pv_actuels": 40,
+    "pv_temporaires": 0,
     "des_de_vie": {
       "type": "d12",
       "total": 5,
