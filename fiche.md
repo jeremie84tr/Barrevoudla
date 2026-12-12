@@ -13,7 +13,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 - Dés de vie : 5/5 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
-- États : Dépossédé de son équipement (tournoi de l'arène) : ni Aubéclat, ni anneaux, ni monocle · Inspiration : non
+- États : Dépossédé de son équipement (tournoi de l'arène) : ni Aubéclat, ni anneaux, ni monocle, À terre · Inspiration : non
 - Sens : Vision dans le noir 18 m
 
 ## Caractéristiques
