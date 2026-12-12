@@ -37,7 +37,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 17. **Réactions** : **Christophe**, qui s'était écarté pendant l'interrogatoire, est un peu secoué par la mort de son vieil ami. **La capitaine**, elle, juge que c'est **un bon débarras**.
 18. **Le tournoi** : le groupe entre dans l'arène. Les combattants sont **dépossédés de leurs possessions** : il ne reste à Barrevoudla que ses **pouvoirs**.
 19. **Entrée en scène** : en entrant dans l'arène, Barrevoudla crache un **Souffle** vers le ciel pour exciter la foule (Souffle : 2 / 3).
-20. **Combat de l'arène** : **3 combattants** font face au groupe. Initiative de Barrevoudla : dé **9** (+2), soit **11**.
+20. **Combat de l'arène** : **3 combattants** font face au groupe : **Brok**, **Durgi** et **Magda**. Initiative de Barrevoudla : dé **9** (+2), soit **11**.
 21. **Déroulé du combat** :
    - Un adversaire est **projeté sur Barrevoudla** : JS de Force **18**, **réussi** : il encaisse le choc.
    - Barrevoudla reçoit **16 dégâts contondants** (pas en Rage) : 67 → **51 PV**.
@@ -52,6 +52,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 |---|---|---|
 | La capitaine | Capitaine du bateau du groupe | Indique un vendeur d'artefacts pour lever le voile de brouillard |
 | Brok | Adversaire au tournoi de l'arène | En combat |
+| Durgi | Adversaire au tournoi de l'arène | En combat |
+| Magda | Adversaire au tournoi de l'arène | En combat |
 | Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
 | Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
