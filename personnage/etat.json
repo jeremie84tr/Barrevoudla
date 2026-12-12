@@ -124,10 +124,10 @@
     {
       "nom": "Souffle",
       "max": 3,
-      "cases_cochees": 0,
-      "restant": 3,
+      "cases_cochees": 1,
+      "restant": 2,
       "recharge": "repos long",
-      "notes": "Toutes récupérées (repos long à Astera, session 7)"
+      "notes": "1 utilisé en l'air pour exciter la foule à l'entrée dans l'arène (session 7) : 2 restant(s)"
     },
     {
       "nom": "Vol draconique",

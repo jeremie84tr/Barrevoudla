@@ -36,7 +36,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 16. **Aubéclat gagne un niveau** : elle devient l'**épée dans son rocher II**, arme **+1** (attaque +7, dégâts 2d6+4, toujours +1d4 radiants). Un **second cristal** du pommeau scintille désormais d'une **lueur rouge**, à côté du bleu.
 17. **Réactions** : **Christophe**, qui s'était écarté pendant l'interrogatoire, est un peu secoué par la mort de son vieil ami. **La capitaine**, elle, juge que c'est **un bon débarras**.
 18. **Le tournoi** : le groupe entre dans l'arène. Les combattants sont **dépossédés de leurs possessions** : il ne reste à Barrevoudla que ses **pouvoirs**.
-19. *(à compléter en cours de session)*
+19. **Entrée en scène** : en entrant dans l'arène, Barrevoudla crache un **Souffle** vers le ciel pour exciter la foule (Souffle : 2 / 3).
+20. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
