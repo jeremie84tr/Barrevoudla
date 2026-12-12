@@ -2,7 +2,6 @@
   "equipe": [
     "Aubéclat (épée dans son rocher, légèrement éveillée)",
     "Anneau de saut",
-    "Le maudit bâton",
     "Torche",
     "Sac de couchage"
   ],
@@ -28,24 +27,11 @@
       "description": "Porté, permet de lancer le sort Saut depuis l'anneau par une action bonus, à volonté, mais uniquement sur soi-même."
     },
     {
-      "nom": "Le maudit bâton",
-      "type": "Sceptre",
-      "rarete": "Très rare",
-      "poids": "5 kg",
-      "valeur": "7500 po",
-      "charges": {
-        "max": 2,
-        "actuelles": 2,
-        "recuperation": "2 à l'aube"
-      },
-      "description": "Au prix d'une action et d'une charge, permet de ranimer le cadavre d'une créature dont le facteur de puissance est inférieur ou égal au niveau du lanceur moins 2. La réanimation dure une heure maximum. Le lanceur ne peut pas contrôler plus de 2 morts-vivants ainsi ranimés simultanément.",
-      "controle_mort_vivant": "Le mort-vivant ainsi ranimé est sous le contrôle du lanceur. Cependant, après le premier tour de la créature, le lanceur doit réussir un JS d'Intelligence DD 13. Le DD augmente de 1 à chaque tour de la créature. En cas d'échec, la créature échappe au contrôle du lanceur et se met à attaquer tous les êtres vivants qu'elle perçoit.",
-      "js_controle": {
-        "caracteristique": "Intelligence",
-        "dd_initial": 13,
-        "augmentation_par_tour": 1,
-        "bonus_barrevoudla": 2
-      }
+      "nom": "Anneaux du maître et du soumis",
+      "type": "Anneau (paire)",
+      "rarete": "Rare",
+      "description": "Ces anneaux ne peuvent être portés que par des humanoïdes. Lorsque le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis effectue exactement les mêmes gestes que le bras portant l'anneau du maître, dans la limite de ce qui est physiquement possible. Le porteur de l'anneau du maître ne peut pas faire soulever un objet lourd si le porteur de l'anneau du soumis est trop faible. Les deux anneaux sont visuellement identiques.",
+      "provenance": "Obtenus en session 7 au Coin dur (Brumes d'Ys), en échange du maudit bâton (avec la cloche, prise par Christophe, et 245 po partagées)."
     },
     {
       "nom": "Torche",
@@ -66,12 +52,11 @@
   "objets_magiques": [
     "Aubéclat",
     "Anneau de saut",
-    "Le maudit bâton"
+    "Anneaux du maître et du soumis"
   ],
   "syntonise": [
     "Aubéclat",
-    "Anneau de saut",
-    "Le maudit bâton"
+    "Anneau de saut"
   ],
   "capacite_speciale": {
     "nom": "Épée légendaire (Aubéclat)",
@@ -82,10 +67,10 @@
   },
   "monnaie": {
     "pc": 0,
-    "pa": 0,
+    "pa": 5,
     "pe": 0,
-    "po": 160,
+    "po": 282,
     "pp": 0,
-    "note": "160 po obtenues en session 6"
+    "note": "160 po obtenues en session 6 ; +122 po 5 pa en session 7 (moitié des 245 po de l'échange du maudit bâton, partagées avec Christophe)"
   }
 }

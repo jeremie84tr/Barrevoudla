@@ -10,7 +10,7 @@
 Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 - **PV** : 67 / 67, dés de vie 5 / 5d12
 - **Rage** : 3 / 3. **Souffle** : 3 / 3 (2d10, DD 13). **Conscience magique** : 3 / 3. **Vol draconique** : 1 / 1
-- **Maudit bâton** : 2 / 2 charges
+- **Maudit bâton** : 2 / 2 charges (échangé en cours de session)
 - **Monnaie** : 160 po
 
 ## Déroulé
@@ -23,13 +23,14 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 6. **Le Coin dur** : le passant indique la boutique **« le Coin dur »**. Pour le maudit bâton, le vendeur propose en échange, au choix :
    - une **cloche** qui invoque un esclave une fois par jour, avec une **paire d'anneaux identiques** (maître / soumis) ;
    - un **cacatoès traducteur** (toutes les langues).
-7. *(à compléter en cours de session)*
+7. **L'échange** : le groupe choisit la cloche et les anneaux, et le vendeur ajoute **245 po**. **Christophe** prend la cloche, Barrevoudla prend les **anneaux du maître et du soumis** (anneau, rare : quand le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis reproduit ses gestes ; deux anneaux visuellement identiques, portables uniquement par des humanoïdes). Les 245 po sont partagées à 50/50 avec Christophe : **+122 po 5 pa** pour Barrevoudla.
+8. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
 | Nom | Rôle | Statut |
 |---|---|---|
-| Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | Propose un échange contre le maudit bâton |
+| Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A échangé le maudit bâton contre la cloche, les anneaux et 245 po |
 
 ## État de Barrevoudla en fin de session
 *(à compléter)*
@@ -39,5 +40,4 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 - La réponse de la harpie pour le rendez-vous autour de la gnôle.
 - Ce qu'est devenu le capitaine mort-vivant.
 - Explorer Astera et ses ruines.
-- Les Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton.
 - Savoir ce que devient Aube.

@@ -39,7 +39,8 @@
       "role": "Camarade du groupe (moine lutrien, une loutre)",
       "statut": "Avec le groupe",
       "classe": "Moine",
-      "espece": "Lutrien (loutre)"
+      "espece": "Lutrien (loutre)",
+      "notes": "Possède la cloche qui invoque un esclave une fois par jour (échange du maudit bâton au Coin dur, session 7). A reçu la moitié des 245 po de l'échange."
     },
     {
       "nom": "Capitaine Vonn",
@@ -73,8 +74,8 @@
     {
       "nom": "Vendeur du Coin dur",
       "role": "Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera)",
-      "statut": "Rencontré (session 7)",
-      "notes": "Propose d'échanger le maudit bâton contre, au choix : (1) une cloche qui invoque un esclave une fois par jour, avec une paire d'anneaux identiques (maître / soumis) ; (2) un cacatoès traducteur (toutes les langues)."
+      "statut": "Rencontré (session 7) : échange conclu",
+      "notes": "A échangé le maudit bâton contre la cloche qui invoque un esclave une fois par jour et la paire d'anneaux du maître et du soumis, plus 245 po (session 7). Autre offre déclinée : un cacatoès traducteur (toutes les langues)."
     }
   ],
   "creatures": [

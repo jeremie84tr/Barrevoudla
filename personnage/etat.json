@@ -142,14 +142,6 @@
       "restant": 3,
       "recharge": "repos long",
       "notes": ""
-    },
-    {
-      "nom": "Le maudit bâton",
-      "max": 2,
-      "cases_cochees": 0,
-      "restant": 2,
-      "recharge": "2 à l'aube",
-      "notes": "2 charges restantes"
     }
   ],
   "notes": [

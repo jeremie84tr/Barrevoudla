@@ -69,7 +69,6 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 | Souffle | 3/3 | repos long | Toutes récupérées (repos long à Astera, session 7) |
 | Vol draconique | 1/1 | repos long |  |
 | Conscience magique | 3/3 | repos long |  |
-| Le maudit bâton | 2/2 | 2 à l'aube | 2 charges restantes |
 
 ## Traits et aptitudes
 
@@ -110,16 +109,16 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 ## Équipement
 
-Équipé : Aubéclat (épée dans son rocher, légèrement éveillée), Anneau de saut, Le maudit bâton, Torche, Sac de couchage
+Équipé : Aubéclat (épée dans son rocher, légèrement éveillée), Anneau de saut, Torche, Sac de couchage
 
 - **Aubéclat (épée dans son rocher, légèrement éveillée)** (Arme : Maillet d'armes · Légendaire · 10 kg) : Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau, l'un d'eux scintille d'une lueur bleue (10 petits cristaux, l'un d'eux scintille très légèrement).
 - **Anneau de saut** (Anneau · Peu commun · 390 po) : Porté, permet de lancer le sort Saut depuis l'anneau par une action bonus, à volonté, mais uniquement sur soi-même.
-- **Le maudit bâton** (Sceptre · Très rare · 7500 po · 5 kg) : Au prix d'une action et d'une charge, permet de ranimer le cadavre d'une créature dont le facteur de puissance est inférieur ou égal au niveau du lanceur moins 2. La réanimation dure une heure maximum. Le lanceur ne peut pas contrôler plus de 2 morts-vivants ainsi ranimés simultanément.
+- **Anneaux du maître et du soumis** (Anneau (paire) · Rare) : Ces anneaux ne peuvent être portés que par des humanoïdes. Lorsque le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis effectue exactement les mêmes gestes que le bras portant l'anneau du maître, dans la limite de ce qui est physiquement possible. Le porteur de l'anneau du maître ne peut pas faire soulever un objet lourd si le porteur de l'anneau du soumis est trop faible. Les deux anneaux sont visuellement identiques.
 - **Torche** (1 pc) : Brûle 1 heure, lumière vive sur 6 m et lumière faible sur 6 m de plus. Peut servir d'arme courante de corps à corps : 1 dégât de feu si touche.
 - **Sac de couchage** (1 po) : Permet à une créature de taille Petite ou Moyenne de dormir. Réussite automatique aux jets de sauvegarde contre le froid extrême.
 - **Gnôle** (Boisson alcoolisée) : Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie.
 
-Monnaie : 160 po, 0 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6)
+Monnaie : 282 po, 5 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6 ; +122 po 5 pa en session 7 (moitié des 245 po de l'échange du maudit bâton, partagées avec Christophe))
 
 ## Règles à retenir
 
@@ -145,7 +144,7 @@ Session 7 en cours. Lieu : Astera, Brumes d'Ys, boutique « le Coin dur ». Sess
 - Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
 - Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain
-- Maudit bâton : le vendeur du Coin dur (Brumes d'Ys) propose un échange, en attente de décision
+- Maudit bâton : échangé au Coin dur (Brumes d'Ys) contre la cloche (Christophe), les anneaux du maître et du soumis (Barrevoudla) et 245 po partagées (accomplie, session 7)
 
 ### PNJ
 
@@ -162,7 +161,7 @@ Session 7 en cours. Lieu : Astera, Brumes d'Ys, boutique « le Coin dur ». Sess
 | Aube | Fille d'Alesto, 7 ans | Retrouvée : enfermée dans une cage dans le reflet du miroir ; Gromli ouvre la cage, elle est convaincue d'en sortir |
 | Ysambre | Guérisseuse | Bannie par le capitaine Vonn |
 | Expert d'Astera | Expert en objets, à Astera | Rencontré (session 6) |
-| Vendeur du Coin dur | Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera) | Rencontré (session 7) |
+| Vendeur du Coin dur | Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera) | Rencontré (session 7) : échange conclu |
 
 ### Créatures
 
