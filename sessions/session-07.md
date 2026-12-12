@@ -71,7 +71,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Barrevoudla frappe **Basil** 2 fois à la massue : **6** et **11 dégâts contondants**, plus **1 dégât de force** de la pixie (**18** au total).
    - **Basil est KO** : le basilic, censé être increvable, s'est fait démolir. **Les Pierres écarlates remportent le tournoi.**
 28. **Le spectacle** : Barrevoudla et **Mineruva** font le spectacle autour du cadavre du basilic.
-29. *(à compléter en cours de session)*
+29. **Fin du tournoi** : les armes sont rendues et le groupe récupère ses affaires. Récompense : **2500 po** à partager entre les membres du groupe (répartition indiquée à la session suivante).
+30. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
@@ -95,6 +96,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 *(à compléter)*
 
 ## À suivre
+- La répartition des 2500 po du tournoi.
 - Trouver **Ulric dans les bas-fonds** pour l'artefact qui lève le voile de brouillard.
 - Le tournoi de l'arène d'Astera.
 - La réponse de la harpie pour le rendez-vous autour de la gnôle.

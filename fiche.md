@@ -13,7 +13,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 - Dés de vie : 5/5 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
-- États : Dépossédé de son équipement (tournoi de l'arène) : ni Aubéclat, ni anneaux, ni monocle · Inspiration : non
+- États : – · Inspiration : non
 - Sens : Vision dans le noir 18 m
 
 ## Caractéristiques
@@ -59,7 +59,6 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 | Attaque basée sur la Force | +6 | +3 | +2 dégâts supplémentaires en Rage (inclus : +3 de base sans Rage) |
 | Attaque basée sur la Dextérité | +5 | +2 |  |
 | Mains nues | +6 | 1d4+3 contondants | Règle de la table : 1d4 de dégâts de base. En Rage : 1d4+5. |
-| Massue à deux mains (récupérée dans l'arène) | +6 | 1d8+3 contondants | Temporaire (dernier combat de l'arène, session 7). À deux mains. En Rage : 1d8+5. |
 | Aubéclat (épée légendaire II, +1) | +7 | 2d6+4 contondants | Maillet d'armes +1, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. Cristal rouge allumé : +1 attaque et dégâts. |
 | Souffle | – | 2d10 (3d10 au niveau 11) feu | Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 13, moitié si réussi. |
 
@@ -121,7 +120,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 - **Gnôle** (Boisson alcoolisée) : Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie.
 - **Monocle de bourge** (Objet merveilleux · Peu commun) : En regardant une cible, vous pouvez décider de révéler son score d'Intelligence. Si la cible est moins intelligente que vous, vous obtenez l'avantage aux tests de Charisme contre elle. En revanche, si elle est plus intelligente, vous obtenez le désavantage.
 
-Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -122,5 po en session 7 (moitié des 245 po payées au vendeur du Coin dur, partagées avec Christophe))
+Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -122,5 po en session 7 (moitié des 245 po payées au vendeur du Coin dur, partagées avec Christophe). En attente : part des 2500 po du tournoi de l'arène, à répartir dans le groupe (détail à la session suivante))
 
 ## Règles à retenir
 
@@ -139,14 +138,14 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : les Pierres écarlates remportent le tournoi de l'arène. Barrevoudla et Mineruva font le spectacle autour du cadavre de Basil. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
+Session 7 en cours. Lieu : Astera, à la sortie de l'arène. Session 7 : les Pierres écarlates ont remporté le tournoi de l'arène (2500 po à partager). Affaires et armes récupérées. Piste en attente : Ulric dans les bas-fonds.
 
 ### Quêtes
 
 - Offrir l'alliance à la harpie (accomplie en session 6)
 - Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
-- Tournoi de l'arène d'Astera : remporté par les Pierres écarlates (Barrevoudla : « la Sueur rouge »), session 7
+- Tournoi de l'arène d'Astera : remporté par les Pierres écarlates (Barrevoudla : « la Sueur rouge »), session 7 ; 2500 po à partager dans le groupe (répartition à la session suivante)
 - Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)
 - Acheter chez un vendeur d'artefacts (indiqué par la capitaine) un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif ; piste : « Ulric dans les bas-fonds » (dernier mot de Billy)
 

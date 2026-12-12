@@ -23,9 +23,7 @@
       "reussites": 0,
       "echecs": 0
     },
-    "etats": [
-      "Dépossédé de son équipement (tournoi de l'arène) : ni Aubéclat, ni anneaux, ni monocle"
-    ],
+    "etats": [],
     "resistances": [
       "feu"
     ],
@@ -58,13 +56,6 @@
       "degats": "1d4+3",
       "type_degats": "contondants",
       "notes": "Règle de la table : 1d4 de dégâts de base. En Rage : 1d4+5."
-    },
-    {
-      "nom": "Massue à deux mains (récupérée dans l'arène)",
-      "bonus_attaque": 6,
-      "degats": "1d8+3",
-      "type_degats": "contondants",
-      "notes": "Temporaire (dernier combat de l'arène, session 7). À deux mains. En Rage : 1d8+5."
     },
     {
       "nom": "Aubéclat (épée légendaire II, +1)",

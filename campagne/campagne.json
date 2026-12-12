@@ -9,7 +9,7 @@
     "Offrir l'alliance à la harpie (accomplie en session 6)",
     "Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)",
     "Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)",
-    "Tournoi de l'arène d'Astera : remporté par les Pierres écarlates (Barrevoudla : « la Sueur rouge »), session 7",
+    "Tournoi de l'arène d'Astera : remporté par les Pierres écarlates (Barrevoudla : « la Sueur rouge »), session 7 ; 2500 po à partager dans le groupe (répartition à la session suivante)",
     "Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)",
     "Acheter chez un vendeur d'artefacts (indiqué par la capitaine) un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif ; piste : « Ulric dans les bas-fonds » (dernier mot de Billy)"
   ],
@@ -36,8 +36,7 @@
   ],
   "situation_actuelle": {
     "en_combat": false,
-    "lieu": "Arène d'Astera, tournoi",
-    "notes": "Session 7 : les Pierres écarlates remportent le tournoi de l'arène. Barrevoudla et Mineruva font le spectacle autour du cadavre de Basil. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.",
-    "adversaire": "Basil et la Montagne : KO (dernier combat de l'arène)"
+    "lieu": "Astera, à la sortie de l'arène",
+    "notes": "Session 7 : les Pierres écarlates ont remporté le tournoi de l'arène (2500 po à partager). Affaires et armes récupérées. Piste en attente : Ulric dans les bas-fonds."
   }
 }
