@@ -40,6 +40,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 20. **Combat de l'arène** : **3 combattants** font face au groupe. Initiative de Barrevoudla : dé **9** (+2), soit **11**.
 21. **Déroulé du combat** :
    - Un adversaire est **projeté sur Barrevoudla** : JS de Force **18**, **réussi** : il encaisse le choc.
+   - Barrevoudla reçoit **16 dégâts contondants** (pas en Rage) : 67 → **51 PV**.
 22. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
