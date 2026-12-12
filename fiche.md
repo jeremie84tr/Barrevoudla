@@ -137,7 +137,7 @@ Monnaie : 160 po, 0 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6)
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Astera, quartier des Brumes d'Ys. Session 7 : le groupe est dans le quartier des Brumes d'Ys. Le tournoi de l'arène (Barrevoudla : « la Sueur rouge » ; groupe : « les Pierres écarlates ») a lieu demain.
+Session 7 en cours. Lieu : Astera, Brumes d'Ys, boutique « le Coin dur ». Session 7 : le groupe est dans le quartier des Brumes d'Ys. Le tournoi de l'arène (Barrevoudla : « la Sueur rouge » ; groupe : « les Pierres écarlates ») a lieu demain.
 
 ### Quêtes
 
@@ -145,7 +145,7 @@ Session 7 en cours. Lieu : Astera, quartier des Brumes d'Ys. Session 7 : le grou
 - Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
 - Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain
-- Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton
+- Maudit bâton : le vendeur du Coin dur (Brumes d'Ys) propose un échange, en attente de décision
 
 ### PNJ
 
@@ -162,6 +162,7 @@ Session 7 en cours. Lieu : Astera, quartier des Brumes d'Ys. Session 7 : le grou
 | Aube | Fille d'Alesto, 7 ans | Retrouvée : enfermée dans une cage dans le reflet du miroir ; Gromli ouvre la cage, elle est convaincue d'en sortir |
 | Ysambre | Guérisseuse | Bannie par le capitaine Vonn |
 | Expert d'Astera | Expert en objets, à Astera | Rencontré (session 6) |
+| Vendeur du Coin dur | Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera) | Rencontré (session 7) |
 
 ### Créatures
 

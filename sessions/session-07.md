@@ -20,12 +20,16 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 3. **L'arène** : Barrevoudla se présente à l'arène sous le nom de **« la Sueur rouge »**. Le groupe se nomme **« les Pierres écarlates »**. Le tournoi a lieu demain.
 4. **Les Brumes d'Ys** : le groupe se rend dans ce quartier d'Astera.
 5. **L'expert** : Barrevoudla demande à un passant où trouver l'expert à qui vendre un objet magique rare.
-6. *(à compléter en cours de session)*
+6. **Le Coin dur** : le passant indique la boutique **« le Coin dur »**. Pour le maudit bâton, le vendeur propose en échange, au choix :
+   - une **cloche** qui invoque un esclave une fois par jour, avec une **paire d'anneaux identiques** (maître / soumis) ;
+   - un **cacatoès traducteur** (toutes les langues).
+7. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
 | Nom | Rôle | Statut |
 |---|---|---|
+| Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | Propose un échange contre le maudit bâton |
 
 ## État de Barrevoudla en fin de session
 *(à compléter)*

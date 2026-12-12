@@ -69,6 +69,12 @@
       "role": "Expert en objets, à Astera",
       "statut": "Rencontré (session 6)",
       "notes": "A proposé 250 po pour le maudit bâton (valeur estimée : 7500 po) : offre refusée par Barrevoudla. A indiqué qu'un expert dans les Brumes d'Ys pourrait être intéressé par l'objet."
+    },
+    {
+      "nom": "Vendeur du Coin dur",
+      "role": "Marchand d'objets magiques, boutique « le Coin dur », quartier des Brumes d'Ys (Astera)",
+      "statut": "Rencontré (session 7)",
+      "notes": "Propose d'échanger le maudit bâton contre, au choix : (1) une cloche qui invoque un esclave une fois par jour, avec une paire d'anneaux identiques (maître / soumis) ; (2) un cacatoès traducteur (toutes les langues)."
     }
   ],
   "creatures": [
