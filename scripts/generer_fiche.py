@@ -89,7 +89,8 @@ def generer():
           "## Équipement", "", f"Équipé : {liste(inv['equipe'])}", ""]
     for o in inv["inventaire"]:
         meta = " · ".join(str(o[k]) for k in ("type", "rarete", "valeur", "masse", "poids") if k in o)
-        L.append(f"- **{o['nom']}**" + (f" ({meta})" if meta else "") + f" : {o.get('description', '')}")
+        L.append(f"- **{o['nom']}**" + (f" ({meta})" if meta else "") + f" : {o.get('description', '')}"
+                 + (f" *{o['notes']}*" if o.get("notes") else ""))
     mo = inv["monnaie"]
     L += ["", f"Monnaie : {mo['po']:g} po".replace(".", ",")
           + (f" ({mo['note']})" if mo.get("note") else ""), ""]
