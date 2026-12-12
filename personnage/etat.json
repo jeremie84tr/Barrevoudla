@@ -23,7 +23,9 @@
       "reussites": 0,
       "echecs": 0
     },
-    "etats": [],
+    "etats": [
+      "Dépossédé de son équipement (tournoi de l'arène) : ni Aubéclat, ni anneaux, ni monocle"
+    ],
     "resistances": [
       "feu"
     ],

@@ -13,7 +13,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 - Dés de vie : 5/5 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
-- États : – · Inspiration : non
+- États : Dépossédé de son équipement (tournoi de l'arène) : ni Aubéclat, ni anneaux, ni monocle · Inspiration : non
 - Sens : Vision dans le noir 18 m
 
 ## Caractéristiques
@@ -137,7 +137,7 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Astera, boutique de Billy. Session 7 : Billy est mort après avoir écrit « Ulric dans les bas-fonds ». Aubéclat passe au niveau II. Le tournoi de l'arène a lieu demain.
+Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : jour du tournoi. Les combattants sont dépossédés de leurs possessions : Barrevoudla n'a plus que ses pouvoirs (Rage, Souffle, Vol draconique, Accès sauvage, mains nues). Piste en attente : Ulric dans les bas-fonds.
 
 ### Quêtes
 

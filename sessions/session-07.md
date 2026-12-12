@@ -35,7 +35,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 15. **La mort de Billy** : Barrevoudla lui enfonce une **seconde torche dans la gorge** (prise elle aussi dans la pièce), puis lui donne un papier et une plume. Billy dessine un **doigt d'honneur**. Barrevoudla lui **tranche une jambe** avec Aubéclat. Billy écrit **« Ulric dans les bas-fonds »** et **meurt**. Barrevoudla lui coupe la seconde jambe et **fixe les deux jambes au comptoir**, le cadavre visible derrière.
 16. **Aubéclat gagne un niveau** : elle devient l'**épée dans son rocher II**, arme **+1** (attaque +7, dégâts 2d6+4, toujours +1d4 radiants). Un **second cristal** du pommeau scintille désormais d'une **lueur rouge**, à côté du bleu.
 17. **Réactions** : **Christophe**, qui s'était écarté pendant l'interrogatoire, est un peu secoué par la mort de son vieil ami. **La capitaine**, elle, juge que c'est **un bon débarras**.
-18. *(à compléter en cours de session)*
+18. **Le tournoi** : le groupe entre dans l'arène. Les combattants sont **dépossédés de leurs possessions** : il ne reste à Barrevoudla que ses **pouvoirs**.
+19. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
