@@ -23,7 +23,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 6. **Le Coin dur** : le passant indique la boutique **« le Coin dur »**. Pour le maudit bâton, le vendeur propose en échange, au choix :
    - une **cloche** qui invoque un esclave une fois par jour, avec une **paire d'anneaux identiques** (maître / soumis) ;
    - un **cacatoès traducteur** (toutes les langues).
-7. **L'échange** : le groupe choisit la cloche et les anneaux, et le vendeur ajoute **245 po**. **Christophe** prend la cloche, Barrevoudla prend les **anneaux du maître et du soumis** (anneau, rare : quand le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis reproduit ses gestes ; deux anneaux visuellement identiques, portables uniquement par des humanoïdes). Les 245 po sont partagées à 50/50 avec Christophe : **+122,5 po** pour Barrevoudla (la monnaie est comptée uniquement en po).
+7. **L'échange** : le groupe choisit la cloche et les anneaux, et **paie 245 po** au vendeur en plus du bâton. **Christophe** prend la cloche, Barrevoudla prend les **anneaux du maître et du soumis** (anneau, rare : quand le porteur de l'anneau du maître le décide, le bras portant l'anneau du soumis reproduit ses gestes ; deux anneaux visuellement identiques, portables uniquement par des humanoïdes). Les 245 po sont payées à 50/50 avec Christophe : **-122,5 po** pour Barrevoudla (la monnaie est comptée uniquement en po).
 8. **Le monocle de bourge** : Gromli achète un **monocle de bourge** (objet merveilleux, peu commun : en regardant une cible, révèle son score d'Intelligence ; avantage aux tests de Charisme contre une cible moins intelligente, désavantage contre une plus intelligente). Il le **prête à Barrevoudla**, le plus intelligent du groupe.
 9. *(à compléter en cours de session)*
 
@@ -31,7 +31,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 
 | Nom | Rôle | Statut |
 |---|---|---|
-| Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A échangé le maudit bâton contre la cloche, les anneaux et 245 po |
+| Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
 
 ## État de Barrevoudla en fin de session
 *(à compléter)*

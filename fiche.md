@@ -119,7 +119,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 - **Gnôle** (Boisson alcoolisée) : Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie.
 - **Monocle de bourge** (Objet merveilleux · Peu commun) : En regardant une cible, vous pouvez décider de révéler son score d'Intelligence. Si la cible est moins intelligente que vous, vous obtenez l'avantage aux tests de Charisme contre elle. En revanche, si elle est plus intelligente, vous obtenez le désavantage.
 
-Monnaie : 282,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; +122,5 po en session 7 (moitié des 245 po de l'échange du maudit bâton, partagées avec Christophe))
+Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -122,5 po en session 7 (moitié des 245 po payées au vendeur du Coin dur, partagées avec Christophe))
 
 ## Règles à retenir
 
@@ -145,7 +145,7 @@ Session 7 en cours. Lieu : Astera, Brumes d'Ys, boutique « le Coin dur ». Sess
 - Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)
 - Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
 - Tournoi de l'arène d'Astera : Barrevoudla est inscrit sous le nom de « la Sueur rouge », avec le groupe « les Pierres écarlates » ; le tournoi a lieu demain
-- Maudit bâton : échangé au Coin dur (Brumes d'Ys) contre la cloche (Christophe), les anneaux du maître et du soumis (Barrevoudla) et 245 po partagées (accomplie, session 7)
+- Maudit bâton : échangé au Coin dur (Brumes d'Ys), avec 245 po payées en commun, contre la cloche (Christophe) et les anneaux du maître et du soumis (Barrevoudla) (accomplie, session 7)
 
 ### PNJ
 
