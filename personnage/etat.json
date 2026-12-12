@@ -60,6 +60,13 @@
       "notes": "Règle de la table : 1d4 de dégâts de base. En Rage : 1d4+5."
     },
     {
+      "nom": "Massue à deux mains (récupérée dans l'arène)",
+      "bonus_attaque": 6,
+      "degats": "1d8+3",
+      "type_degats": "contondants",
+      "notes": "Temporaire (dernier combat de l'arène, session 7). À deux mains. En Rage : 1d8+5."
+    },
+    {
       "nom": "Aubéclat (épée légendaire II, +1)",
       "bonus_attaque": 7,
       "degats": "2d6+4",
@@ -122,11 +129,11 @@
     {
       "nom": "Rage",
       "max": 3,
-      "cases_cochees": 2,
-      "restant": 1,
+      "cases_cochees": 3,
+      "restant": 0,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "Rage terminée avec la fin du deuxième combat de l'arène (session 7) : 1 charge(s) restante(s)",
-      "en_cours": false
+      "notes": "En Rage (dernier combat de l'arène, session 7), Accès sauvage 3 : esprit explosif réactivable par une action bonus. 0 charge restante",
+      "en_cours": true
     },
     {
       "nom": "Souffle",

@@ -61,7 +61,10 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - **Gromli** met **Corentin** à terre. Les adversaires **se rendent** : **deuxième victoire**. Barrevoudla termine à **38 / 67 PV**, sa Rage prend fin.
 26. **Le dernier adversaire** : le groupe découvre son prochain et dernier adversaire du tournoi : un **basilic à six pattes**, qui a **anéanti** son adversaire précédent.
 27. **Dernier combat de l'arène** : face au groupe, **la Montagne** (humanoïde) et **Basil** (le basilic à six pattes). Initiative de Barrevoudla : **13**. Barrevoudla commence à **38 / 67 PV**.
-   - *(à compléter)*
+   - Barrevoudla entre en **Rage** (0 / 3 restante) : **Accès sauvage 3** : un esprit (une **pixie**) apparaît près d'un ennemi et explosera en fin de tour (réactivable par une action bonus à chaque tour).
+   - Il récupère une **massue à deux mains** (1d8) dans l'arène.
+   - Il attaque **la Montagne** 2 fois : **2 échecs**.
+   - La **pixie explose** : **5 dégâts de force** à la Montagne.
 28. *(à compléter en cours de session)*
 
 ## Personnages rencontrés

@@ -59,6 +59,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 | Attaque basée sur la Force | +6 | +3 | +2 dégâts supplémentaires en Rage (inclus : +3 de base sans Rage) |
 | Attaque basée sur la Dextérité | +5 | +2 |  |
 | Mains nues | +6 | 1d4+3 contondants | Règle de la table : 1d4 de dégâts de base. En Rage : 1d4+5. |
+| Massue à deux mains (récupérée dans l'arène) | +6 | 1d8+3 contondants | Temporaire (dernier combat de l'arène, session 7). À deux mains. En Rage : 1d8+5. |
 | Aubéclat (épée légendaire II, +1) | +7 | 2d6+4 contondants | Maillet d'armes +1, à deux mains, Lourde, légendaire. 10 kg. Cristal bleu allumé : +1d4 radiants. Cristal rouge allumé : +1 attaque et dégâts. |
 | Souffle | – | 2d10 (3d10 au niveau 11) feu | Remplace une attaque. Cône 4,50 m ou ligne 9 m x 1,50 m. JS DEX DD 13, moitié si réussi. |
 
@@ -66,7 +67,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 1/3 | 1 au repos court, toutes au repos long | Rage terminée avec la fin du deuxième combat de l'arène (session 7) : 1 charge(s) restante(s) |
+| Rage | 0/3 | 1 au repos court, toutes au repos long | En Rage (dernier combat de l'arène, session 7), Accès sauvage 3 : esprit explosif réactivable par une action bonus. 0 charge restante |
 | Souffle | 1/3 | repos long | 1 en l'air à l'entrée de l'arène, 1 sur Ambroise, Sylve et Corentin (session 7) : 1 restant(s) |
 | Vol draconique | 1/1 | repos long |  |
 | Conscience magique | 3/3 | repos long |  |
