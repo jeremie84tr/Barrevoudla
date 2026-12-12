@@ -60,7 +60,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Barrevoudla **se relève** et frappe **Corentin** 2 fois à mains nues : **6** et **8 dégâts** (14).
    - **Gromli** met **Corentin** à terre. Les adversaires **se rendent** : **deuxième victoire**. Barrevoudla termine à **38 / 67 PV**, sa Rage prend fin.
 26. **Le dernier adversaire** : le groupe découvre son prochain et dernier adversaire du tournoi : un **basilic à six pattes**, qui a **anéanti** son adversaire précédent.
-27. **Dernier combat de l'arène** : face au groupe, **la Montagne** (humanoïde) et **Basil** (le basilic à six pattes). Initiative de Barrevoudla : dé **15** (+2), soit **17**. Barrevoudla commence à **38 / 67 PV**.
+27. **Dernier combat de l'arène** : face au groupe, **la Montagne** (humanoïde) et **Basil** (le basilic à six pattes). Initiative de Barrevoudla : **13**. Barrevoudla commence à **38 / 67 PV**.
    - *(à compléter)*
 28. *(à compléter en cours de session)*
 
