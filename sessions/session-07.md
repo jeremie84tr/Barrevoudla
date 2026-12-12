@@ -67,6 +67,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - La **pixie explose** : **5 dégâts de force** à la Montagne.
    - **Basil** regarde Barrevoudla une fois au cours de ce premier tour.
    - Tour suivant : Barrevoudla frappe **la Montagne** 2 fois à la massue : **9** et **11 dégâts contondants**. Nouvelle **pixie** (action bonus) : **6 dégâts de force**. Total du tour : **26** (31 depuis le début du combat). Basil ne le regarde pas à ce tour.
+   - **La Montagne est KO**. **Basil** continue de combattre.
 28. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
@@ -81,7 +82,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 | Sylve | Druidesse, adversaire au tournoi (2ᵉ combat) | S'est rendue |
 | Corentin | Guerrier, adversaire au tournoi (2ᵉ combat) | Vaincu par Gromli, son équipe se rend |
 | Croc | Loup, familier de l'équipe adverse (2ᵉ combat) | S'est rendu avec son équipe |
-| La Montagne | Humanoïde, adversaire au tournoi (dernier combat) | En combat |
+| La Montagne | Humanoïde, adversaire au tournoi (dernier combat) | KO |
 | Basil | Basilic à six pattes, adversaire au tournoi (dernier combat) | En combat |
 | Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
 | Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
