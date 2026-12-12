@@ -4,8 +4,7 @@
     "Anneau de saut",
     "Le maudit bâton",
     "Torche",
-    "Sac de couchage",
-    "Alliance"
+    "Sac de couchage"
   ],
   "inventaire": [
     {
@@ -59,9 +58,9 @@
       "description": "Permet à une créature de taille Petite ou Moyenne de dormir. Réussite automatique aux jets de sauvegarde contre le froid extrême."
     },
     {
-      "nom": "Alliance",
-      "type": "Bijou",
-      "description": "Récupérée sur la créature du village par Gromli, qui l'a offerte à Barrevoudla pour qu'il l'offre à sa harpie. Même bague qu'Alesto : elle appartenait à Maelis, son épouse (confirmé)."
+      "nom": "Gnôle",
+      "type": "Boisson alcoolisée",
+      "description": "Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie."
     }
   ],
   "objets_magiques": [
@@ -85,8 +84,8 @@
     "pc": 0,
     "pa": 0,
     "pe": 0,
-    "po": 0,
+    "po": 160,
     "pp": 0,
-    "note": "Gérée par le MJ pour le moment"
+    "note": "160 po obtenues en session 6"
   }
 }

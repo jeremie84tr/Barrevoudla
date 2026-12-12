@@ -3,15 +3,15 @@
 > Fichier généré par `scripts/generer_fiche.py` : ne pas modifier à la main.
 
 Drakéide rouge · Barbare (Magie sauvage) niveau 4 · Fermier · Chaotique bon
-Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas Urban) · Session 5, mise à jour le 2026-10-31
+Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas Urban) · Session 7, mise à jour le 2026-12-12
 
 ## Combat
 
 | PV | PV temp. | CA | Initiative | Vitesse | Maîtrise | Perception passive |
 |---|---|---|---|---|---|---|
-| 23/53 | 0 | 14 | +2 | 9 m | +2 | 10 |
+| 53/53 | 0 | 14 | +2 | 9 m | +2 | 10 |
 
-- Dés de vie : 0/4 d12
+- Dés de vie : 4/4 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
 - États : – · Inspiration : non
 - Sens : Vision dans le noir 18 m
@@ -65,8 +65,8 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 1/3 | 1 au repos court, toutes au repos long | 1 charge restante (Rage terminée avec la fin du combat) |
-| Souffle | 1/2 | repos long | 1 charge restante |
+| Rage | 3/3 | 1 au repos court, toutes au repos long | Toutes récupérées (repos long à Astera, session 7) |
+| Souffle | 2/2 | repos long | Toutes récupérées (repos long à Astera, session 7) |
 | Conscience magique | 2/2 | repos long |  |
 | Le maudit bâton | 2/2 | 2 à l'aube | 2 charges restantes |
 
@@ -106,16 +106,16 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 ## Équipement
 
-Équipé : Aubéclat (épée dans son rocher, légèrement éveillée), Anneau de saut, Le maudit bâton, Torche, Sac de couchage, Alliance
+Équipé : Aubéclat (épée dans son rocher, légèrement éveillée), Anneau de saut, Le maudit bâton, Torche, Sac de couchage
 
 - **Aubéclat (épée dans son rocher, légèrement éveillée)** (Arme : Maillet d'armes · Légendaire · 10 kg) : Ajoute 1d4 dégâts radiants. 10 cristaux sont visibles sur le pommeau, l'un d'eux scintille d'une lueur bleue (10 petits cristaux, l'un d'eux scintille très légèrement).
 - **Anneau de saut** (Anneau · Peu commun · 390 po) : Porté, permet de lancer le sort Saut depuis l'anneau par une action bonus, à volonté, mais uniquement sur soi-même.
 - **Le maudit bâton** (Sceptre · Très rare · 7500 po · 5 kg) : Au prix d'une action et d'une charge, permet de ranimer le cadavre d'une créature dont le facteur de puissance est inférieur ou égal au niveau du lanceur moins 2. La réanimation dure une heure maximum. Le lanceur ne peut pas contrôler plus de 2 morts-vivants ainsi ranimés simultanément.
 - **Torche** (1 pc) : Brûle 1 heure, lumière vive sur 6 m et lumière faible sur 6 m de plus. Peut servir d'arme courante de corps à corps : 1 dégât de feu si touche.
 - **Sac de couchage** (1 po) : Permet à une créature de taille Petite ou Moyenne de dormir. Réussite automatique aux jets de sauvegarde contre le froid extrême.
-- **Alliance** (Bijou) : Récupérée sur la créature du village par Gromli, qui l'a offerte à Barrevoudla pour qu'il l'offre à sa harpie. Même bague qu'Alesto : elle appartenait à Maelis, son épouse (confirmé).
+- **Gnôle** (Boisson alcoolisée) : Récupérée en secret dans la taverne du village de Corvelune (session 5). Destinée au rendez-vous avec la harpie.
 
-Monnaie : 0 po, 0 pa, 0 pc, 0 pe, 0 pp (Gérée par le MJ pour le moment)
+Monnaie : 160 po, 0 pa, 0 pc, 0 pe, 0 pp (160 po obtenues en session 6)
 
 ## Règles à retenir
 
@@ -133,12 +133,15 @@ Monnaie : 0 po, 0 pa, 0 pc, 0 pe, 0 pp (Gérée par le MJ pour le moment)
 
 ## Situation actuelle
 
-Session 5 terminée. Lieu : Camp, puis bateau. Fin de la session 5. Le groupe est au camp et au bateau.
+Session 7 en cours. Lieu : Astera, ville portuaire bâtie sur de nombreuses ruines. Début de la session 7. Repos long à Astera, la veille du tournoi de l'arène.
 
 ### Quêtes
 
-- Offrir l'alliance à la harpie
+- Offrir l'alliance à la harpie (accomplie en session 6)
 - Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)
+- Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)
+- Tournoi de l'arène d'Astera : Barrevoudla est inscrit, le tournoi a lieu demain
+- Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton
 
 ### PNJ
 
@@ -146,7 +149,7 @@ Session 5 terminée. Lieu : Camp, puis bateau. Fin de la session 5. Le groupe es
 |---|---|---|
 | Americ | Paladin, compagnon d'expédition | Mort (désigné du doigt par la créature géante (l'Arpenteur nocturne)) |
 | Alesto | Second de l'équipage du bateau | Mort |
-| Harpie (nom non indiqué) | Intérêt amoureux déclaré de Barrevoudla (ne voyage pas avec le groupe) | Apparaît lors d'événements ponctuels |
+| Harpie (nom : un cri d'oiseau) | Intérêt amoureux déclaré de Barrevoudla (ne voyage pas avec le groupe) | Apparaît lors d'événements ponctuels ; a reçu l'alliance (session 6) |
 | Gromli | Camarade du groupe (nain) | Avec le groupe |
 | Mineruva | Camarade du groupe (ensorceleuse) | Avec le groupe |
 | Christophe | Camarade du groupe (moine lutrien, une loutre) | Avec le groupe |
@@ -154,7 +157,9 @@ Session 5 terminée. Lieu : Camp, puis bateau. Fin de la session 5. Le groupe es
 | Maelis | Épouse d'Alesto, mère d'Aube | Morte : c'était la créature du village (confirmé) |
 | Aube | Fille d'Alesto, 7 ans | Retrouvée : enfermée dans une cage dans le reflet du miroir ; Gromli ouvre la cage, elle est convaincue d'en sortir |
 | Ysambre | Guérisseuse | Bannie par le capitaine Vonn |
+| Expert d'Astera | Expert en objets, à Astera | Rencontré (session 6) |
 
 ### Créatures
 
 - **L'Arpenteur nocturne** (En liberté) : Créature géante qui a pointé Americ du doigt, le tuant. Semée par le groupe après la fuite par les crêtes et le franchissement du gouffre.
+- **Capitaine mort-vivant** (Inconnu (combat en mer, session 6)) : Capitaine squelettique des ennemis qui ont abordé le bateau en mer (session 6). Possède un artefact qui projette la foudre : sa dernière attaque a fait perdre ses 30 derniers PV à Barrevoudla et l'a laissé à terre, assommé. Son artefact de foudre s'est détruit.

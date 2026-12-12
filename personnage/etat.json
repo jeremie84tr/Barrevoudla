@@ -7,13 +7,13 @@
   },
   "combat": {
     "pv_max": 53,
-    "pv_actuels": 23,
+    "pv_actuels": 53,
     "pv_temporaires": 0,
     "des_de_vie": {
       "type": "d12",
       "total": 4,
-      "restants": 0,
-      "note": "Les 4d12 ont été dépensés (repos court)"
+      "restants": 4,
+      "note": "Tous récupérés (repos long à Astera, début de session 7)"
     },
     "classe_armure": 14,
     "initiative": 2,
@@ -113,19 +113,19 @@
     {
       "nom": "Rage",
       "max": 3,
-      "cases_cochees": 2,
-      "restant": 1,
+      "cases_cochees": 0,
+      "restant": 3,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "1 charge restante (Rage terminée avec la fin du combat)",
+      "notes": "Toutes récupérées (repos long à Astera, session 7)",
       "en_cours": false
     },
     {
       "nom": "Souffle",
       "max": 2,
-      "cases_cochees": 1,
-      "restant": 1,
+      "cases_cochees": 0,
+      "restant": 2,
       "recharge": "repos long",
-      "notes": "1 charge restante"
+      "notes": "Toutes récupérées (repos long à Astera, session 7)"
     },
     {
       "nom": "Conscience magique",

@@ -1,12 +1,15 @@
 {
   "nom": "Halloween sur l'île de Corvelune",
   "mj": "Nicolas Urban",
-  "session": 5,
-  "date_maj": "2026-10-31",
-  "statut": "Session 5 terminée",
+  "session": 7,
+  "date_maj": "2026-12-12",
+  "statut": "Session 7 en cours",
   "quetes": [
-    "Offrir l'alliance à la harpie",
-    "Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)"
+    "Offrir l'alliance à la harpie (accomplie en session 6)",
+    "Sauver Aube (accomplie : Gromli a ouvert la cage du miroir ; les ténèbres sont aspirées par le miroir)",
+    "Revoir la harpie pour boire ensemble la gnôle récupérée à la taverne de Corvelune (réponse de la harpie ce soir)",
+    "Tournoi de l'arène d'Astera : Barrevoudla est inscrit, le tournoi a lieu demain",
+    "Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton"
   ],
   "lieux": [
     "Île de départ (sessions 1 à 4, tutoriel) : camps de gobelins à l'est et à l'ouest, fort du nord (château des gobelins), forêt et massifs dangereux au centre, harpies",
@@ -18,12 +21,16 @@
     "Taverne du village (le groupe y dort)",
     "Fort gardé par des squelettes (le capitaine affirme que c'est sûr)",
     "Lieu du rituel d'Ysambre : miroir dans lequel Aube était enfermée",
-    "Camp et bateau (retour du groupe)"
+    "Camp et bateau (retour du groupe)",
+    "Île d'Astera : destination du bateau (session 6)",
+    "Pont du bateau : combat maritime puis abordage (session 6)",
+    "Astera : ville portuaire bâtie sur de nombreuses ruines (arrivée en session 6)",
+    "Arène d'Astera : tournoi auquel Barrevoudla est inscrit (session 6)",
+    "Brumes d'Ys : un expert pourrait y être intéressé par le maudit bâton (pas encore visité)"
   ],
   "situation_actuelle": {
     "en_combat": false,
-    "lieu": "Camp, puis bateau",
-    "adversaire": "Créature de grande taille du village : achevée",
-    "notes": "Fin de la session 5. Le groupe est au camp et au bateau."
+    "lieu": "Astera, ville portuaire bâtie sur de nombreuses ruines",
+    "notes": "Début de la session 7. Repos long à Astera, la veille du tournoi de l'arène."
   }
 }
