@@ -47,7 +47,8 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - Barrevoudla reçoit **22 dégâts contondants**, divisés par deux par la Rage : **11 dégâts** (51 → **40 PV**).
    - **Accès sauvage 5** : **Magda**, l'attaquante, subit **5 dégâts de force** en retour.
    - **Victoire** : le groupe remporte le **premier combat** du tournoi. Barrevoudla termine à **40 / 67 PV**, sa Rage prend fin.
-22. *(à compléter en cours de session)*
+22. **Le corridor** : avant le combat suivant, le groupe croise ses **prochains adversaires** dans le corridor. Ils comptent un **magicien** parmi eux.
+23. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 
@@ -65,6 +66,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 *(à compléter)*
 
 ## À suivre
+- Deuxième combat du tournoi : l'équipe adverse compte un magicien.
 - Trouver **Ulric dans les bas-fonds** pour l'artefact qui lève le voile de brouillard.
 - Le tournoi de l'arène d'Astera.
 - La réponse de la harpie pour le rendez-vous autour de la gnôle.
