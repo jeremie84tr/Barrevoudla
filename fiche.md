@@ -138,7 +138,7 @@ Monnaie : 37,5 po (Comptée uniquement en po. 160 po obtenues en session 6 ; -12
 
 ## Situation actuelle
 
-Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène, premier combat gagné contre Brok, Durgi et Magda. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
+Session 7 en cours. Lieu : Arène d'Astera, tournoi. Session 7 : tournoi de l'arène, deuxième combat. Barrevoudla est toujours sans son équipement. Piste en attente : Ulric dans les bas-fonds.
 
 ### Quêtes
 

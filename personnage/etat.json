@@ -31,7 +31,7 @@
     ],
     "immunites": [],
     "vulnerabilites": [],
-    "en_combat": false
+    "en_combat": true
   },
   "sens": {
     "perception_passive": 10,
