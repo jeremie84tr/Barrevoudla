@@ -49,7 +49,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
    - **Victoire** : le groupe remporte le **premier combat** du tournoi. Barrevoudla termine à **40 / 67 PV**, sa Rage prend fin.
 22. **Le corridor** : avant le combat suivant, le groupe croise ses **prochains adversaires** dans le corridor. Ils comptent un **magicien** parmi eux.
 23. **Un admirateur** : un spectateur offre une **potion** à Barrevoudla, qui récupère **6 PV** (40 → **46 PV**).
-24. **Deuxième combat de l'arène** : face au groupe, **Ambroise** (le mage), **Sylve** (druidesse) et **Corentin** (guerrier). Initiative de Barrevoudla : dé **2** (+2), soit **4**.
+24. **Deuxième combat de l'arène** : face au groupe, **Ambroise** (le mage), **Sylve** (druidesse) et **Corentin** (guerrier), accompagnés de leur familier **Croc**, un loup. Initiative de Barrevoudla : dé **2** (+2), soit **4**.
 25. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
@@ -63,6 +63,7 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 | Ambroise | Mage, adversaire au tournoi (2ᵉ combat) | En combat |
 | Sylve | Druidesse, adversaire au tournoi (2ᵉ combat) | En combat |
 | Corentin | Guerrier, adversaire au tournoi (2ᵉ combat) | En combat |
+| Croc | Loup, familier de l'équipe adverse (2ᵉ combat) | En combat |
 | Billy | Vendeur d'artefacts, vieille connaissance de Christophe | Mort, tué par Barrevoudla après avoir écrit « Ulric dans les bas-fonds » |
 | Ulric | Piste pour l'artefact du voile de brouillard | Dans les bas-fonds, pas encore rencontré |
 | Vendeur du Coin dur | Marchand d'objets magiques, Brumes d'Ys | A reçu le maudit bâton et 245 po contre la cloche et les anneaux |
