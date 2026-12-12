@@ -40,7 +40,7 @@
       "statut": "Avec le groupe",
       "classe": "Moine",
       "espece": "Lutrien (loutre)",
-      "notes": "Possède la cloche qui invoque un esclave une fois par jour (échange du maudit bâton au Coin dur, session 7). A payé la moitié des 245 po versées au vendeur."
+      "notes": "Possède la cloche qui invoque un esclave une fois par jour (échange du maudit bâton au Coin dur, session 7). A payé la moitié des 245 po versées au vendeur. Connaît Billy, le vendeur d'artefacts, et négocie avec lui (session 7)."
     },
     {
       "nom": "Capitaine Vonn",
@@ -84,10 +84,10 @@
       "notes": "De retour au bateau (session 7), indique au groupe où trouver un vendeur d'artefacts pour acheter un artefact capable de lever le voile de brouillard qui empêche le navire de rejoindre son objectif."
     },
     {
-      "nom": "Vendeur d'artefacts",
-      "role": "Marchand d'artefacts indiqué par la capitaine (Astera)",
+      "nom": "Billy",
+      "role": "Vendeur d'artefacts indiqué par la capitaine (Astera), vieille connaissance de Christophe",
       "statut": "Rencontré (session 7)",
-      "notes": "Selon Christophe, il a le regard fuyant. Le monocle de bourge révèle qu'il est « con comme une brique » : bien moins intelligent que Barrevoudla, qui a donc l'avantage aux tests de Charisme contre lui."
+      "notes": "Selon Christophe, il a le regard fuyant. Le monocle de bourge révèle qu'il est « con comme une brique » : bien moins intelligent que Barrevoudla, qui a donc l'avantage aux tests de Charisme contre lui. Barrevoudla a tenté de l'intimider, sans succès. Christophe le connaissait : ils évoquent le passé et Christophe négocie."
     }
   ],
   "creatures": [
