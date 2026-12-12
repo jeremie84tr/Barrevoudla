@@ -9,7 +9,7 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | PV | PV temp. | CA | Initiative | Vitesse | Maîtrise | Perception passive |
 |---|---|---|---|---|---|---|
-| 46/67 | 0 | 14 | +2 | 12 m | +3 | 10 |
+| 46/67 | 6 | 14 | +2 | 12 m | +3 | 10 |
 
 - Dés de vie : 5/5 d12
 - Résistances : feu · Immunités : – · Vulnérabilités : –
@@ -66,8 +66,8 @@ Joueur : Jérémie · Campagne : Halloween sur l'île de Corvelune (MJ Nicolas U
 
 | Ressource | Restant | Recharge | Notes |
 |---|---|---|---|
-| Rage | 2/3 | 1 au repos court, toutes au repos long | Rage terminée avec la fin du premier combat de l'arène (session 7) : 2 charge(s) restante(s) |
-| Souffle | 2/3 | repos long | 1 utilisé en l'air pour exciter la foule à l'entrée dans l'arène (session 7) : 2 restant(s) |
+| Rage | 1/3 | 1 au repos court, toutes au repos long | En Rage (2ᵉ combat de l'arène, session 7), Accès sauvage 1 : nécrotique sur les ennemis à 9 m (JS CON), PV temporaires. 1 charge(s) restante(s) |
+| Souffle | 1/3 | repos long | 1 en l'air à l'entrée de l'arène, 1 sur Ambroise, Sylve et Corentin (session 7) : 1 restant(s) |
 | Vol draconique | 1/1 | repos long |  |
 | Conscience magique | 3/3 | repos long |  |
 

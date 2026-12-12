@@ -50,7 +50,10 @@ Passage au **niveau 5** et repos long à Astera, la veille du tournoi.
 22. **Le corridor** : avant le combat suivant, le groupe croise ses **prochains adversaires** dans le corridor. Ils comptent un **magicien** parmi eux.
 23. **Un admirateur** : un spectateur offre une **potion** à Barrevoudla, qui récupère **6 PV** (40 → **46 PV**).
 24. **Deuxième combat de l'arène** : face au groupe, **Ambroise** (le mage), **Sylve** (druidesse) et **Corentin** (guerrier), accompagnés de leur familier **Croc**, un loup. Initiative de Barrevoudla : dé **2** (+2), soit **4**.
-25. *(à compléter en cours de session)*
+25. **Déroulé du deuxième combat** :
+   - Barrevoudla lance son **Souffle** (1 / 3 restant) : **Ambroise, Sylve et Corentin** sont touchés, **14 dégâts de feu** chacun.
+   - Il entre en **Rage** (1 / 3 restante) : **Accès sauvage 1** : les 3 adversaires subissent **4 dégâts nécrotiques** de plus. Barrevoudla gagne 1d12 (**1**) + 5 = **6 PV temporaires**.
+26. *(à compléter en cours de session)*
 
 ## Personnages rencontrés
 

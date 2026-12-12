@@ -8,7 +8,7 @@
   "combat": {
     "pv_max": 67,
     "pv_actuels": 46,
-    "pv_temporaires": 0,
+    "pv_temporaires": 6,
     "des_de_vie": {
       "type": "d12",
       "total": 5,
@@ -122,19 +122,19 @@
     {
       "nom": "Rage",
       "max": 3,
-      "cases_cochees": 1,
-      "restant": 2,
+      "cases_cochees": 2,
+      "restant": 1,
       "recharge": "1 au repos court, toutes au repos long",
-      "notes": "Rage terminée avec la fin du premier combat de l'arène (session 7) : 2 charge(s) restante(s)",
-      "en_cours": false
+      "notes": "En Rage (2ᵉ combat de l'arène, session 7), Accès sauvage 1 : nécrotique sur les ennemis à 9 m (JS CON), PV temporaires. 1 charge(s) restante(s)",
+      "en_cours": true
     },
     {
       "nom": "Souffle",
       "max": 3,
-      "cases_cochees": 1,
-      "restant": 2,
+      "cases_cochees": 2,
+      "restant": 1,
       "recharge": "repos long",
-      "notes": "1 utilisé en l'air pour exciter la foule à l'entrée dans l'arène (session 7) : 2 restant(s)"
+      "notes": "1 en l'air à l'entrée de l'arène, 1 sur Ambroise, Sylve et Corentin (session 7) : 1 restant(s)"
     },
     {
       "nom": "Vol draconique",
